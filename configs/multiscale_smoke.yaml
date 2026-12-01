@@ -1,0 +1,10 @@
+seed: 7
+threads: 2
+patients: 6
+cells_per_patient: 32
+folds: 3
+hidden: 24
+epochs: 8
+lr: 0.003
+align_weight: 0.1
+draws: 16

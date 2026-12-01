@@ -7,13 +7,21 @@ def main():
     if len(sys.argv)>1 and sys.argv[1].startswith('--') and sys.argv[1] not in ('--help','-h'):
         from legacy_main import main as old
         old(); return
-    p=argparse.ArgumentParser(description='Marrow Recoverability: frozen evidence and matched reliability')
+    if len(sys.argv)>1 and sys.argv[1]=='program-screen':
+        from marrow.biology.screen.main import main as screen
+        sys.argv.pop(1); screen(); return
+    p=argparse.ArgumentParser(description='MarrowP: multiscale research and frozen evidence')
     sub=p.add_subparsers(dest='cmd',required=True)
+    q=sub.add_parser('research-smoke',help='Run multiscale CLIP and MeanFlow synthetic integration')
+    q.add_argument('--config',default='configs/multiscale_smoke.yaml'); q.add_argument('--out',required=True)
     sub.add_parser('final-report',help='Rebuild the frozen Phase 10 atlas and figures without model fitting')
     sub.add_parser('verify-evidence',help='Verify frozen regional support and original prediction artifacts')
     q=sub.add_parser('matched-reliability',help='Reproduce pooled targets and calculate technical split-half repeatability')
     q.add_argument('--config',default='configs/phase10.yaml'); q.add_argument('--manifest'); q.add_argument('--out')
     a=p.parse_args()
+    if a.cmd=='research-smoke':
+        from marrow.multiscale.study import run
+        run(a.config,a.out); return
     if a.cmd=='final-report':
         from reports.final.build import main as build_report
         build_report(); return
