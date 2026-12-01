@@ -1,0 +1,86 @@
+seed: 7
+synthetic: false
+manifest: datasets/human/manifest.json
+registry: resources/human_phase3_registry.json
+output: runs/human_matched
+cpu_threads: 2
+device: cpu
+data:
+  patch_um: 16
+  patch_size: 24
+  require_mask: true
+  radii:
+  - 15
+  - 30
+  - 60
+  max_neighbors: 12
+  target_radius: 30
+encoder:
+  kind: masked_cnn
+  width: 64
+  epochs: 15
+  lr: 0.001
+  batch_size: 128
+  max_cells_per_slide: 10000
+model:
+  width: 64
+training:
+  epochs: 40
+  steps_per_epoch: 20
+  batch_size: 128
+  lr: 0.003
+  weight_decay: 0.001
+evaluation:
+  folds: 7
+  variants:
+  - geometry
+  - local
+  - neighbors
+  - joint_mean
+  - universal
+  - joint_attention
+  - shuffled
+  - shifted
+  - shuffled_counts
+  composition: true
+  primary: wnt5a_ror2_colocalization/cell
+  deployment_variant: joint_mean
+  calibration_patients: 9
+  alpha: 0.1
+  within_patient_fraction: 0.9
+  bootstrap: 2000
+  endpoint_baselines:
+  - ridge_endpoint
+  - boosted_endpoint
+regional:
+  scales_um:
+  - 64
+  - 128
+  min_cells: 5
+  folds: 5
+  variants:
+  - median
+  - geometry
+  - local
+  - neighbors
+  - joint
+  - shifted
+  - boosted
+  - boosted_geometry
+  - boosted_local
+  - boosted_neighbors
+  - boosted_shifted
+  cell_types: []
+  ridge_alphas:
+  - 1
+  - 10
+  - 100
+  - 1000
+  boosted_l2:
+  - 1
+  - 10
+  thinning_repeats: 10
+  bootstrap: 2000
+  minimum_gain: 0.05
+  minimum_external_patients: 5
+  minimum_reliability: 0.5

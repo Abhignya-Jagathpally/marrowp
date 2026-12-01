@@ -1,0 +1,9 @@
+{
+  "study": "GSE159426",
+  "matrix_sha256": "43caec3186b78ed796bfce2e4763c75c1ad1985c7f06c676b2b8c2c510a67ae4",
+  "program_sha256": "f01d3b17c959aed3a35f7d60987bfb84d57b7ceb58ee7e044523c5ec62c987da",
+  "scores_sha256": "9a3dba6601ad98c2a9ce74168ea33968b6900caa6ed366adf3723b101c241e89",
+  "n_samples": 58,
+  "n_rank_genes": 292,
+  "n_program_genes": 9
+}

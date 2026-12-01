@@ -1,0 +1,11 @@
+[start] mode=feasibility, device=cpu, synthetic=True, torch=2.10.0+cpu, seed=7
+[feasibility] SYNTH_00: cells=121, genes=19, median_total=123.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_01: cells=121, genes=19, median_total=126.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_02: cells=121, genes=19, median_total=125.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_03: cells=121, genes=19, median_total=128.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_04: cells=121, genes=19, median_total=126.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_05: cells=121, genes=19, median_total=129.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_06: cells=121, genes=19, median_total=128.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_07: cells=121, genes=19, median_total=125.0, zero_depth=0, candidate_genes=18/18
+[feasibility] SYNTH_08: cells=121, genes=19, median_total=124.0, zero_depth=0, candidate_genes=18/18
+[feasibility] shared genes=19, complete programs=8/8; no silent target modification

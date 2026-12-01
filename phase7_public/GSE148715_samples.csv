@@ -1,0 +1,39 @@
+gsm,title,organism,source,characteristics,treatment,description
+GSM4490233,Patient 67,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 67 | venetoclax auc: 0.8941 | t(11;14): No,,BM054530R001
+GSM4490234,Patient 9,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 9 | venetoclax auc: 0.08 | t(11;14): Yes,,BM058468RA001
+GSM4490235,Patient 11,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 11 | venetoclax auc: 0.5514 | t(11;14): No,,BM058473RA001
+GSM4490236,Patient 13,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 13 | venetoclax auc: 0.7248 | t(11;14): No,,BM058491RA001
+GSM4490237,Patient 14,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 14 | venetoclax auc: 0.4525 | t(11;14): No,,BM058496RA001
+GSM4490238,Patient 17,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 17 | venetoclax auc: 0.3429 | t(11;14): No,,BM058521RA001
+GSM4490239,Patient 24,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 24 | venetoclax auc: 0.1547 | t(11;14): Yes,,BM058591RA001
+GSM4490240,Patient 25,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 25 | venetoclax auc: 0.5824 | t(11;14): No,,BM058597RA001
+GSM4490241,Patient 35,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 35 | venetoclax auc: 0.4254 | t(11;14): Yes,,BM058629RA001
+GSM4490242,Patient 40,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 40 | venetoclax auc: 0.7207 | t(11;14): No,,BM058646RA001
+GSM4490243,Patient 41,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 41 | venetoclax auc: 0.2788 | t(11;14): No,,BM058652RA001
+GSM4490244,Patient 43,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 43 | venetoclax auc: 0.1321 | t(11;14): No,,BM058656RA001
+GSM4490245,Patient 46,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 46 | venetoclax auc: 0.1977 | t(11;14): No,,BM058670RA002
+GSM4490246,Patient 48,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 48 | venetoclax auc: 0.1539 | t(11;14): Yes,,BM058676RA001
+GSM4490247,Patient 50,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 50 | venetoclax auc: 0.4047 | t(11;14): Yes,,BM058680RA001
+GSM4490248,Patient 63,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 63 | venetoclax auc: 0.082 | t(11;14): No,,BM058730RA001
+GSM4490249,Patient 75,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 75 | venetoclax auc: 0.713 | t(11;14): No,,BM058754RA001
+GSM4490250,Patient 14-2,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 79 | venetoclax auc: 0.307 | t(11;14): No,,BM059205RA001
+GSM4490251,Patient 81,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 81 | venetoclax auc: 0.3694 | t(11;14): No,,BM059262RA001
+GSM4490252,Patient 84,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 84 | venetoclax auc: 0.6467 | t(11;14): No,,BM059284RA001
+GSM4490253,Patient 86,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 86 | venetoclax auc: 0.09409 | t(11;14): No,,BM059338RA001
+GSM4490254,Patient 87,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 87 | venetoclax auc: 0.6169 | t(11;14): Yes,,BM059465RA001
+GSM4490255,Patient 11-2,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 90 | venetoclax auc: 0.7096 | t(11;14): No,,BM059709DA001
+GSM4490256,Patient 91,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 91 | venetoclax auc: 0.4539 | t(11;14): No,,BM059725RA001
+GSM4490257,Patient 92,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 92 | venetoclax auc: 0.3593 | t(11;14): No,,BM059766RA001
+GSM4490258,Patient 95,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 95 | venetoclax auc: 0.4822 | t(11;14): No,,BM059945RA001
+GSM4490259,Patient 101,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 101 | venetoclax auc: 0.2947 | t(11;14): No,,BM060153RA001
+GSM4490260,Patient 106,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 106 | venetoclax auc: 0.4412 | t(11;14): No,,MMPT  106 control
+GSM4490261,Patient 107,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 107 | venetoclax auc: 0.03584 | t(11;14): No,,MMPT  107 control
+GSM4490262,Patient 108,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 108 | venetoclax auc: 0.4202 | t(11;14): No,,MMPT  108 control
+GSM4490263,Patient 109,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 109 | venetoclax auc: 0.4617 | t(11;14): No,,MMPT 109 sort control
+GSM4490264,Patient 26,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 26 | venetoclax auc: 0.08384 | t(11;14): No,,PC000004RA001
+GSM4490265,Patient 30,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 30 | venetoclax auc: 0.2981 | t(11;14): No,,1
+GSM4490266,Patient 10,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 10 | venetoclax auc: 0.445 | t(11;14): No,,2
+GSM4490267,Patient 44,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 44 | venetoclax auc: 0.32 | t(11;14): No,,5
+GSM4490268,Patient 52,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 52 | venetoclax auc: 0.8138 | t(11;14): Yes,,6
+GSM4490269,Patient 36,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 36 | venetoclax auc: 0.7195 | t(11;14): No,,7
+GSM4490270,Patient 62,Homo sapiens,Primary Patient Sample,disease state: Multiple Myeloma | patient id: 62 | venetoclax auc: 0.4133 | t(11;14): No,,9

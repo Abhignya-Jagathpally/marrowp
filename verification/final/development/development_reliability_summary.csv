@@ -1,0 +1,17 @@
+scale_um,endpoint,median,count
+32,cytotoxic_effector_transcripts,0.051163686270538855,9
+32,er_stress_transcripts,0.8507692307692307,9
+32,mif_transcripts,0.6123076923076923,9
+32,proteasome_beta_transcripts,0.12810156036157472,9
+32,ror2_transcripts,0.48113948052050215,9
+32,wnt5a_ror2_transcripts,0.6962877605238746,9
+32,wnt5a_transcripts,0.4646153846153846,9
+32,wnt_antagonist_transcripts,-0.013466718965275177,9
+64,cytotoxic_effector_transcripts,0.21666666666666667,9
+64,er_stress_transcripts,0.9333333333333332,9
+64,mif_transcripts,0.7166666666666667,9
+64,proteasome_beta_transcripts,0.09999999999999999,9
+64,ror2_transcripts,0.7666666666666667,9
+64,wnt5a_ror2_transcripts,0.8833333333333333,9
+64,wnt5a_transcripts,0.7666666666666667,9
+64,wnt_antagonist_transcripts,0.06666666666666667,9

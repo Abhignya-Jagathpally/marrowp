@@ -1,0 +1,87 @@
+{
+  "synthetic_only": true,
+  "provenance": "V2 investigator-defined abundance targets; simulated genes only, no validated resistance signature",
+  "universe": [
+    "DDIT3",
+    "DKK1",
+    "DNAJB9",
+    "FRZB",
+    "GNLY",
+    "GZMB",
+    "HSP90B1",
+    "HSPA5",
+    "MIF",
+    "NKG7",
+    "PRF1",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "ROR2",
+    "SFRP1",
+    "SFRP2",
+    "WNT5A",
+    "ACTB"
+  ],
+  "programs": {
+    "wnt5a_ror2_transcripts": {
+      "weights": {
+        "WNT5A": 1,
+        "ROR2": 1
+      },
+      "transform": "abundance"
+    },
+    "mif_transcripts": {
+      "weights": {
+        "MIF": 1
+      },
+      "transform": "abundance"
+    },
+    "er_stress_transcripts": {
+      "weights": {
+        "HSPA5": 1,
+        "HSP90B1": 1,
+        "DNAJB9": 1,
+        "DDIT3": 1
+      },
+      "transform": "abundance"
+    },
+    "proteasome_beta_transcripts": {
+      "weights": {
+        "PSMB5": 1,
+        "PSMB6": 1,
+        "PSMB7": 1
+      },
+      "transform": "abundance"
+    },
+    "wnt_antagonist_transcripts": {
+      "weights": {
+        "DKK1": 1,
+        "SFRP1": 1,
+        "SFRP2": 1,
+        "FRZB": 1
+      },
+      "transform": "abundance"
+    },
+    "cytotoxic_effector_transcripts": {
+      "weights": {
+        "NKG7": 1,
+        "GNLY": 1,
+        "PRF1": 1,
+        "GZMB": 1
+      },
+      "transform": "abundance"
+    },
+    "wnt5a_transcripts": {
+      "weights": {
+        "WNT5A": 1
+      },
+      "transform": "abundance"
+    },
+    "ror2_transcripts": {
+      "weights": {
+        "ROR2": 1
+      },
+      "transform": "abundance"
+    }
+  }
+}

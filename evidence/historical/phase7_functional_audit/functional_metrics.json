@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "metric": "spearman_rho",
+    "estimate": -0.15715297027200767,
+    "one_sided_p": 0.8214,
+    "bootstrap_95": [
+      -0.4693822998154987,
+      0.19380744024730012
+    ],
+    "bootstrap_valid": 2000,
+    "n_independent_reviewed_patients": 36,
+    "n_excluded": 2,
+    "nonresponse_prevalence": null,
+    "interpretation": "Exploratory transfer of mixed-replication candidate; no model refitting"
+  },
+  "exclude_both": {
+    "metric": "spearman_rho",
+    "estimate": -0.15509206248945828,
+    "one_sided_p": 0.8131,
+    "bootstrap_95": [
+      -0.476191440106879,
+      0.21368738998425038
+    ],
+    "bootstrap_valid": 2000,
+    "n_independent_reviewed_patients": 34,
+    "n_excluded": 4,
+    "nonresponse_prevalence": null,
+    "interpretation": "Exploratory transfer of mixed-replication candidate; no model refitting"
+  },
+  "all_profiles_descriptive": {
+    "metric": "spearman_rho",
+    "estimate": -0.07528587853912456,
+    "one_sided_p": 0.6746,
+    "bootstrap_95": [
+      -0.4189859191371119,
+      0.2835643889785007
+    ],
+    "bootstrap_valid": 2000,
+    "n_independent_reviewed_patients": 38,
+    "n_excluded": 0,
+    "nonresponse_prevalence": null,
+    "interpretation": "Exploratory transfer of mixed-replication candidate; no model refitting"
+  },
+  "source_hashes": {
+    "workbook": "2ceb65d1add6c62e2ebbaf1eb28712130b092106126345e910ea91b31bdf347e",
+    "scores": "3beced8e88b56abf64fd55c041101a22ae7d4380e287f64bf91efe1008859472",
+    "program": "f01d3b17c959aed3a35f7d60987bfb84d57b7ceb58ee7e044523c5ec62c987da"
+  },
+  "limitations": "Submitted expression matrix is truncated; scores independently unverified; patient linkage provisional. All-profile inference not valid under repeats."
+}

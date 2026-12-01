@@ -1,0 +1,126 @@
+{
+  "mode": "regional-external",
+  "config": {
+    "seed": 7,
+    "synthetic": true,
+    "manifest": "datasets/synthetic/manifest.json",
+    "registry": "resources/synthetic_registry.json",
+    "output": "runs/synthetic",
+    "cpu_threads": 2,
+    "device": "cpu",
+    "data": {
+      "patch_um": 16,
+      "patch_size": 24,
+      "require_mask": true,
+      "radii": [
+        15,
+        30,
+        60
+      ],
+      "max_neighbors": 12,
+      "target_radius": 30
+    },
+    "encoder": {
+      "kind": "masked_cnn",
+      "width": 16,
+      "epochs": 2,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_cells_per_slide": 512
+    },
+    "model": {
+      "width": 24
+    },
+    "training": {
+      "epochs": 15,
+      "steps_per_epoch": 5,
+      "batch_size": 32,
+      "lr": 0.003,
+      "weight_decay": 0.001
+    },
+    "evaluation": {
+      "folds": 3,
+      "variants": [
+        "geometry",
+        "local",
+        "neighbors",
+        "joint_mean",
+        "universal",
+        "joint_attention",
+        "shuffled",
+        "shifted",
+        "shuffled_counts"
+      ],
+      "composition": true,
+      "primary": "wnt5a_ror2_colocalization/cell",
+      "deployment_variant": "joint_attention",
+      "calibration_patients": 2,
+      "alpha": 0.4,
+      "within_patient_fraction": 0.9,
+      "bootstrap": 500,
+      "endpoint_baselines": [
+        "ridge_endpoint",
+        "boosted_endpoint"
+      ]
+    },
+    "regional": {
+      "scales_um": [
+        32,
+        64
+      ],
+      "min_cells": 3,
+      "folds": 3,
+      "variants": [
+        "median",
+        "geometry",
+        "local",
+        "neighbors",
+        "joint",
+        "shifted",
+        "boosted",
+        "composition",
+        "composition_local",
+        "composition_joint"
+      ],
+      "cell_types": [
+        "plasma",
+        "other"
+      ],
+      "ridge_alphas": [
+        1,
+        10,
+        100
+      ],
+      "boosted_l2": [
+        1
+      ],
+      "thinning_repeats": 3,
+      "bootstrap": 500,
+      "minimum_gain": 0.05,
+      "minimum_external_patients": 3,
+      "minimum_reliability": 0.5
+    }
+  },
+  "arguments": {
+    "config": "configs/synthetic.yaml",
+    "mode": "regional-external",
+    "manifest": "datasets/external/manifest.json",
+    "external_manifest": null,
+    "registry": null,
+    "out": "/tmp/final_region_external",
+    "checkpoint": "/tmp/final_region_run/regional.joblib",
+    "discovery": null,
+    "replication": null,
+    "drug": "bortezomib",
+    "accession": null,
+    "soft": null,
+    "catalog": null,
+    "samples": null,
+    "images": false,
+    "candidates": "resources/programs_v2.json"
+  },
+  "manifest_sha256": "a6736b8ec5cdcead17a201ab5b0d38facfaa7d9429f00c069d752841aded53b8",
+  "registry_sha256": "cbddf203066cd704729513dadd2b2ed830108899fe9c2ec8e8171ab4466278bf",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu"
+}

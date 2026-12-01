@@ -1,0 +1,20 @@
+{
+  "checksums": {
+    "STATUS.json": true,
+    "logs/phase8_rank_development.log": true,
+    "logs/phase8_tests.log": true,
+    "logs/phase8_transfer_verified.log": true,
+    "phase8_rank_development.log": true,
+    "phase8_results.zip": true,
+    "phase8_transfer_verified.log": true,
+    "runs/phase8_rank_development/audit.json": true,
+    "runs/phase8_rank_development/gene_detection.csv": true,
+    "runs/phase8_rank_development/region_reliability.csv": true,
+    "runs/phase8_rank_development/robust_reliability.csv": true,
+    "runs/phase8_transfer_verified/ranking292.csv.gz": true,
+    "runs/phase8_transfer_verified/verification.json": true
+  },
+  "score_max_abs_diff": 1.1102230246251565e-16,
+  "robust_max_abs_diff": 0.0,
+  "limitations": "No raw spatial matrices in archive; split-half not rerun; full transcriptome transform locally verified only; identities provisional."
+}

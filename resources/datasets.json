@@ -1,0 +1,6 @@
+{
+  "development": {"accession": "GSE299193", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299193", "paper": "https://doi.org/10.1182/blood.2025028896"},
+  "external": {"accession": "GSE345302", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345302", "paper": "https://aacrjournals.org/bloodcancerdiscov/article/7/6/999/789643/Spatial-Profiling-Identifies-a-Distinct-and"},
+  "functional": {"url": "https://doi.org/10.7303/syn53254572", "paper": "https://doi.org/10.1158/0008-5472.CAN-24-0886"},
+  "clinical_candidate": {"accession": "GSE9782", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE9782", "caveat": "Microarray; cannot directly apply the frozen count-proportion signature without separately validated harmonization."}
+}

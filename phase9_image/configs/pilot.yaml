@@ -1,0 +1,16 @@
+seed: 7
+pilot_slides: [GSM9035029, GSM9035032]
+window_um: 256
+halo_um: 32
+per_stratum: 3
+match_um: 3
+watershed:
+  sigma_um: 0.7
+  min_area_um2: 8
+  min_peak_um: 2.5
+  foreground_threshold: 0.15
+stardist:
+  model_dir: /replace/with/local/2D_versatile_fluo
+  model_sha256: REPLACE_WITH_VERIFIED_MODEL_TREE_HASH
+  prob_thresh: 0.5
+  nms_thresh: 0.4

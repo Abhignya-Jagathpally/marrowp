@@ -1,0 +1,27 @@
+{
+  "manifest_sha256": "88099df552855fc5e7fab3d0bba8c3cb4bad74d2e25e8fd82e9367c29e69ea29",
+  "frozen_hashes": {
+    "evidence/frozen_grid/phase9c_image_features.json": "bd5bbae512a16054892330e0d3a52ae519d787963ce72cb7ee25d75ce742ee23",
+    "evidence/frozen_grid/phase9c_development.json": "2c7e2fbe07ab8ec434f3dfb48cffea8fb0fe29aba5063c49d652998791189e7d",
+    "evidence/frozen_grid/support.csv.gz": "cc75e1c9c51755197837d12473d4abf8fb14e5414b66dfe9c48e6f9cf35f2502",
+    "phase9_tiles/shared336.json": "f9c1d5bf0dda081e2b90ffa137d6f36d3f761cd1d6f616397b33a179226141b4",
+    "evidence/phase9d/endpoint_metrics.csv": "23f4674e44d22b96a1a5c44034ef9bf92286a8ada31b21cb98271462cc8d8d31",
+    "evidence/phase9d/specimen_metrics.csv": "e72938f3b033f697797427ca0eff22c076a0fa45b72e380f4760abcc543c3e5a"
+  },
+  "repeats": 10,
+  "seed": 7,
+  "min_regions": 3,
+  "scale_um": 128,
+  "regions": 7708,
+  "measured": 7680,
+  "missing": 28,
+  "scope": "Conditional technical split-half repeatability of pooled counts on frozen image-selected support; not independent biological replication or a prediction ceiling; identities and registration provisional.",
+  "outputs": {
+    "matched_atlas.csv": "add85bc6b64422e19574341c588f59de47032fcc576a5fac50c5d788f0637421",
+    "endpoint_reliability.csv": "1d7a79d71b0221e29432be675747f318da27a99aad3fc1a74cc18d7359465fc2",
+    "region_counts.csv.gz": "57ae3f3032a6a1589091efd395d78d31e0094ef06b4310d5c24da139ed094277",
+    "specimen_reliability.csv": "46fdaebdc1458fe5d72cf240f744359dc82b9f49c53c65cab9eabdb1320cb598",
+    "split_repeats.csv": "23aa50b643dc20f035ecfabcc4d51b3e283bc3558a6bfe674d1b8fe89c6ebc3d",
+    "target_verification.csv": "0c9eb66a9ee3a219edcaca6c4163c6e68faf7e43f27ead0c32afddfec1b00193"
+  }
+}

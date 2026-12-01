@@ -1,0 +1,356 @@
+{
+  "source_sha256": "6f626e9a7f19a9c2426b97c68b4bbe3a9fe002a6503c4868095af67472983008",
+  "source_rows": 246656,
+  "wide_rows": 30832,
+  "measured_rows": 30720,
+  "metric_max_errors": {
+    "n": 0.0,
+    "mae": 8.881784197001252e-16,
+    "spearman": 9.71445146547012e-17
+  },
+  "chunks": [
+    {
+      "file": "compact_predictions/000.csv.gz",
+      "sha256": "70df394b81e55b0c0a051749adaa1e14f9d05c0b3fe216c0aa439c3273dca851",
+      "rows": 1290,
+      "bytes": 99286,
+      "slide": "GSM9035029",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/001.csv.gz",
+      "sha256": "0a82ea4fb78e34925ac8c0dc1355c663c7e49fa8f19030e768bd9a92a375a5cb",
+      "rows": 1290,
+      "bytes": 99150,
+      "slide": "GSM9035029",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/002.csv.gz",
+      "sha256": "831a16d1a33c648b6ec447be5a1f5b49309f636dc0d61b703bd0cde84cdb2582",
+      "rows": 1290,
+      "bytes": 99194,
+      "slide": "GSM9035029",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/003.csv.gz",
+      "sha256": "60f8ce98250729f3876a5e0b1109e16823fd3b5a3fc02e7a9c4472e975415844",
+      "rows": 1290,
+      "bytes": 98714,
+      "slide": "GSM9035029",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/004.csv.gz",
+      "sha256": "2a4b2b2103ed8967449ce5c973b6ae463e003fb972754721b32c781cdec6266b",
+      "rows": 1226,
+      "bytes": 92754,
+      "slide": "GSM9035030",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/005.csv.gz",
+      "sha256": "0ff908144682f12a094d8c9879938872fab98252663a3403ee9b4084d8afa32d",
+      "rows": 1226,
+      "bytes": 93049,
+      "slide": "GSM9035030",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/006.csv.gz",
+      "sha256": "ab8b18b2cae63e62f1224dc5e4611e7d4d9c08fefc14beba5a491212275cb562",
+      "rows": 1226,
+      "bytes": 90661,
+      "slide": "GSM9035030",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/007.csv.gz",
+      "sha256": "f5094aa0e5e0d0a3a2da08ecbad3dd9b73b07dbf0f4d609f0d274f8bc306352f",
+      "rows": 1226,
+      "bytes": 91225,
+      "slide": "GSM9035030",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/008.csv.gz",
+      "sha256": "3b86361eaaf2ade6378aea414b4b2c1bee7bd3cf74ec3783aaaf48109e67f8b6",
+      "rows": 811,
+      "bytes": 63614,
+      "slide": "GSM9035031",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/009.csv.gz",
+      "sha256": "b0747518b4e7286a1fa3a84356bf7d1c07db1a83d27192aaca533797b0ef3d3a",
+      "rows": 811,
+      "bytes": 63288,
+      "slide": "GSM9035031",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/010.csv.gz",
+      "sha256": "82ea57e25ce9540818031077f7adc9a710e7549167d419b645618d24dda38969",
+      "rows": 811,
+      "bytes": 63986,
+      "slide": "GSM9035031",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/011.csv.gz",
+      "sha256": "604ef2400fa05673e1d8b03b3861b345109fe56673041ec41c63b752dfa022ef",
+      "rows": 811,
+      "bytes": 64041,
+      "slide": "GSM9035031",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/012.csv.gz",
+      "sha256": "8d7e28e9e3fb9cfe569940fb82b74190f737371ce7620f4f0c4a82931c0a2066",
+      "rows": 734,
+      "bytes": 58209,
+      "slide": "GSM9035032",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/013.csv.gz",
+      "sha256": "c1224ec3f43dd2f69a6b4fb9ef649ba2aa543370737a60ec03fb6146941b62ce",
+      "rows": 734,
+      "bytes": 57523,
+      "slide": "GSM9035032",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/014.csv.gz",
+      "sha256": "460a403ec19b111300c3e8a30f2cae7277969e58914674518f32c57a6bab737c",
+      "rows": 734,
+      "bytes": 58288,
+      "slide": "GSM9035032",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/015.csv.gz",
+      "sha256": "a8d3abfe6ab3fd111cfb76d4421ba5bee85e426c88b0069f1572886c4f13f25f",
+      "rows": 734,
+      "bytes": 58747,
+      "slide": "GSM9035032",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/016.csv.gz",
+      "sha256": "823bb22f9c3665a5c613e81759eed89b9a7f7e09207c356673760a12c9bbb53b",
+      "rows": 392,
+      "bytes": 30092,
+      "slide": "GSM9035033",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/017.csv.gz",
+      "sha256": "2aa125cda24788370035c554036c8e0da572b4053d25b65ada7033b4b382d4bc",
+      "rows": 392,
+      "bytes": 30671,
+      "slide": "GSM9035033",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/018.csv.gz",
+      "sha256": "dcd710bbca5ff435b0a2efb59b0276192cb3ccbfc51d7191a22722f5b78f297b",
+      "rows": 392,
+      "bytes": 30221,
+      "slide": "GSM9035033",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/019.csv.gz",
+      "sha256": "1b804d986e865d8a4928a73c15c1848df19adfacc09df22175b336e5ff062b08",
+      "rows": 392,
+      "bytes": 30326,
+      "slide": "GSM9035033",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/020.csv.gz",
+      "sha256": "c6af88b76fbba2d246784feb9b56dae9a9d383b55d7493f56a507b7be61252fa",
+      "rows": 994,
+      "bytes": 77878,
+      "slide": "GSM9035034",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/021.csv.gz",
+      "sha256": "85e1392282275080ae5874f3d664fc1fd6b45850af206c19aa6d3c2cd9e84823",
+      "rows": 994,
+      "bytes": 77203,
+      "slide": "GSM9035034",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/022.csv.gz",
+      "sha256": "a918680725d241070307fee7d3506cc722f90c8670d35abb42a9366b7b812a00",
+      "rows": 994,
+      "bytes": 77736,
+      "slide": "GSM9035034",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/023.csv.gz",
+      "sha256": "6532808033932bb099175c44b8d112f4b0b4013ad328ea938f0d9118fe99528d",
+      "rows": 994,
+      "bytes": 78127,
+      "slide": "GSM9035034",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/024.csv.gz",
+      "sha256": "8deb202a3ef11c2bc413a4a64d6db82fd566b94913637bf4e2ca5397193289ae",
+      "rows": 379,
+      "bytes": 30307,
+      "slide": "GSM9035035",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/025.csv.gz",
+      "sha256": "1831bb9dba6ef32f64ccf79f46fe6df337142d41139edac6c56b9c3284690d84",
+      "rows": 379,
+      "bytes": 30103,
+      "slide": "GSM9035035",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/026.csv.gz",
+      "sha256": "6b592ea428ac7443859be14a428b3c18dd7455754d289243ac9b05b76262ba29",
+      "rows": 379,
+      "bytes": 30566,
+      "slide": "GSM9035035",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/027.csv.gz",
+      "sha256": "ccbbdbf482a3342ff1b2af32cfc3fc2dff1e74d33f2fb21fe85ff28dac3433fb",
+      "rows": 379,
+      "bytes": 30639,
+      "slide": "GSM9035035",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/028.csv.gz",
+      "sha256": "13f40dbd5ccb74f6e71832dbc212e8e0b41da16952139f3ba7c383d220f7f97c",
+      "rows": 753,
+      "bytes": 57463,
+      "slide": "GSM9035036",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/029.csv.gz",
+      "sha256": "c21dbff18184a6ffe01a3839137a63594179d9be3d1927d5202a6db34da34026",
+      "rows": 753,
+      "bytes": 58156,
+      "slide": "GSM9035036",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/030.csv.gz",
+      "sha256": "84ecdd6c002e65638280e08c4d2ccb4275dd3a3cf5da778e969ff5ddffc36b64",
+      "rows": 753,
+      "bytes": 57899,
+      "slide": "GSM9035036",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/031.csv.gz",
+      "sha256": "3d5d3816a2058e358ea00f6f13121e653585caf8b42027883e9666afd22c8c81",
+      "rows": 753,
+      "bytes": 56305,
+      "slide": "GSM9035036",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/032.csv.gz",
+      "sha256": "fa1ef6867b295d7ad2e1fab8360be46480548be7e15799a0cf674ba6dfc205df",
+      "rows": 785,
+      "bytes": 60947,
+      "slide": "GSM9035037",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/033.csv.gz",
+      "sha256": "16ee6932ff437a9bd1b01d57185bfaf0c91e8ecd30433b07d3658d0b64f7a84f",
+      "rows": 785,
+      "bytes": 60872,
+      "slide": "GSM9035037",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/034.csv.gz",
+      "sha256": "9d0fa831f4f35125cfd550ce5b75ba2dbfc2dd4e0f8d8fe34a3c490bdf3d3ab6",
+      "rows": 785,
+      "bytes": 61423,
+      "slide": "GSM9035037",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/035.csv.gz",
+      "sha256": "76c987b3ca6c1dcb91d4c3a4225edf8cd73a80552552d51bc2377b74b2cdf010",
+      "rows": 785,
+      "bytes": 61169,
+      "slide": "GSM9035037",
+      "endpoint": "TNFRSF17"
+    },
+    {
+      "file": "compact_predictions/036.csv.gz",
+      "sha256": "bef43f4f0ca9498b207f4757b2998511882c4b030aa7853abb21160828236e58",
+      "rows": 344,
+      "bytes": 27608,
+      "slide": "GSM9035038",
+      "endpoint": "IRF4"
+    },
+    {
+      "file": "compact_predictions/037.csv.gz",
+      "sha256": "8a638c977e64cfbaaedd9d6b9411a887edabd592e5a991734d7d203282487b8c",
+      "rows": 344,
+      "bytes": 27408,
+      "slide": "GSM9035038",
+      "endpoint": "MZB1"
+    },
+    {
+      "file": "compact_predictions/038.csv.gz",
+      "sha256": "b1601df47fcc93fa8545b86e509cb0f7baef193e8a48fde4b0a9a709ca821daa",
+      "rows": 344,
+      "bytes": 27861,
+      "slide": "GSM9035038",
+      "endpoint": "SLAMF7"
+    },
+    {
+      "file": "compact_predictions/039.csv.gz",
+      "sha256": "40bb4d131d97a09a45a7c079665447dd4b88dd67f4cd67d2d27a705467a39ddc",
+      "rows": 344,
+      "bytes": 27749,
+      "slide": "GSM9035038",
+      "endpoint": "TNFRSF17"
+    }
+  ],
+  "files": [
+    {
+      "file": "diagnostics.csv",
+      "sha256": "66b1b77e95c8eeed3fc0753637b468be5b00e093b83c5acefef51c6dfefe69a8",
+      "bytes": 71298
+    },
+    {
+      "file": "displacement_summary.csv",
+      "sha256": "38524faa02900463b94dca5e6e34bbbedd49f56ad01009b74f3d730a5c230283",
+      "bytes": 23132
+    },
+    {
+      "file": "spatial_displacements.csv",
+      "sha256": "66d61415c28d544a5debd1e40998f206d4e733496c869b5f7d6b09f44ddbc8a8",
+      "bytes": 324591
+    },
+    {
+      "file": "summary.csv",
+      "sha256": "1d9c439b30aacba8667a97e5fc52b4d766149c4a1b06700ccbf2134c38ea767d",
+      "bytes": 5080
+    }
+  ],
+  "claim": "exploratory frozen predictions; median-centering uses observed targets solely for evaluation; spatial displacements are descriptive matched-support controls, not randomization tests"
+}

@@ -1,0 +1,5 @@
+manifest: datasets/human/manifest.json
+output: runs/phase10_matched_reliability
+repeats: 10
+seed: 7
+min_regions: 3

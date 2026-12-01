@@ -1,0 +1,16 @@
+[start] mode=preflight, device=cpu, synthetic=True, torch=2.10.0+cpu, seed=7
+[panel] SYNTH_00: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_01: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_02: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_03: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_04: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_05: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_06: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_07: 19 genes, 121 cells; intersection=19
+[panel] SYNTH_08: 19 genes, 121 cells; intersection=19
+[panel] EXT_00: 19 genes, 121 cells; intersection=19
+[panel] EXT_01: 19 genes, 121 cells; intersection=19
+[panel] EXT_02: 19 genes, 121 cells; intersection=19
+[registry] universe=19, categories=19, programs=8
+[preflight] frozen universe missing=0 []
+[complete] panel intersection=19; no training

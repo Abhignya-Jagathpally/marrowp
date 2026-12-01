@@ -1,0 +1,10 @@
+[
+  {
+    "accession": "REPLACE_WITH_GEO_GSM_ACCESSION",
+    "patient": "REPLACE_WITH_VERIFIED_PATIENT_ID",
+    "cohort": "REPLACE_WITH_COHORT_ID",
+    "projection": "REPLACE_WITH_PROJECTION_JSON_PATH",
+    "coordinate_source": "Xenium supplied centroids (paired assay); validate independent DAPI segmentation before image-only deployment",
+    "registration_reviewed": false
+  }
+]

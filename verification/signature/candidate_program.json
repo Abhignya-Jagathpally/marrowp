@@ -1,0 +1,35 @@
+{
+  "weights": {
+    "DDIT3": 2.0100737665685946,
+    "DKK1": -1.467793596165541,
+    "DNAJB9": -0.11709068516330441,
+    "FRZB": -0.01735116930757734,
+    "GNLY": -0.06358418901040092,
+    "GZMB": 0.09977025826873202,
+    "HSP90B1": 0.01389081257330161,
+    "HSPA5": -0.018786827277167864,
+    "MIF": -0.01366740620358024,
+    "NKG7": 0.05815337917950981,
+    "PRF1": 0.04981283703679737,
+    "PSMB6": 0.06696650636119288,
+    "PSMB7": 0.03697413268185856,
+    "SFRP2": 0.15056171736583512,
+    "WNT5A": 0.10839737086858467,
+    "ACTB": 0.11878197038262227
+  },
+  "transform": "signed_log",
+  "evidence": {
+    "drug": "bortezomib",
+    "discovery_patients": 50,
+    "replication_patients": 25,
+    "discovery_spearman": 0.9332533013205282,
+    "replication_spearman": 0.846923076923077,
+    "replication_mae": 0.47533890791145067,
+    "intercept": -3.119243806893643,
+    "selected": 16,
+    "discovery_sha256": "1a20732fcee950ef9c273934dc42de7b1434498dd06e2237b21fd0cd0cb0d980",
+    "validation_sha256": "e23aa25b713665cabd1a296550d8c6010e327b6e89a0c2c5b4f750e458790b88",
+    "status": "candidate_not_automatically_approved",
+    "transform": "signed_log; input must already be log1p(1e4 * proportion) over identical universe"
+  }
+}

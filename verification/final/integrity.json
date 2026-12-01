@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "development_patients": 9,
+  "external_patients": 3,
+  "oof_records": 24480,
+  "oof_duplicate_keys": 0,
+  "external_records": 8160,
+  "external_duplicate_keys": 0,
+  "rna_independent_prediction_records": 4896,
+  "parity_joined_records": 4896,
+  "maximum_prediction_difference": 0.0,
+  "external_contrasts": 144,
+  "minimum_holm_sign_p": 1.0,
+  "tests_passed": 15,
+  "human_patients": 0
+}

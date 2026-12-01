@@ -1,0 +1,27 @@
+{
+  "provenance": "Exploratory abundance probes, not drug-response signatures. Additional shared genes selected for biological roles and feature availability, no external expression used.",
+  "programs": {
+    "screen_cxcl12": [
+      "CXCL12"
+    ],
+    "screen_xbp1": [
+      "XBP1"
+    ],
+    "screen_mzb1": [
+      "MZB1"
+    ],
+    "screen_irf4": [
+      "IRF4"
+    ],
+    "screen_vcam1": [
+      "VCAM1"
+    ],
+    "screen_psmb5": [
+      "PSMB5"
+    ],
+    "wnt5a_ror2_transcripts": [
+      "WNT5A",
+      "ROR2"
+    ]
+  }
+}

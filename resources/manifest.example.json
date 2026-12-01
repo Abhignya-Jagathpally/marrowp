@@ -1,0 +1,12 @@
+[
+  {
+    "patient": "REPLACE_WITH_VERIFIED_PATIENT_ID",
+    "slide": "REPLACE_WITH_VERIFIED_SLIDE_ID",
+    "cells": "sample/cells.csv",
+    "matrix": "sample/cell_feature_matrix.h5",
+    "image": "sample/dapi.npy",
+    "mask": "sample/nuclei_labels.npy",
+    "pixel_um": 0.425,
+    "origin_um": [0.0, 0.0]
+  }
+]

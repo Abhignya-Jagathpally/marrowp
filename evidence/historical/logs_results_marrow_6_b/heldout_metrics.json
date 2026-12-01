@@ -1,0 +1,33 @@
+{
+  "APEX_PS341": {
+    "n": 71,
+    "nonresponders": 33,
+    "auroc": 0.613237639553429,
+    "auc_ci95": [
+      0.4840510366826156,
+      0.7384370015948963
+    ],
+    "p_auc_gt_half": 0.05141422561845162,
+    "average_precision": 0.5504832305639217,
+    "prevalence": 0.4647887323943662,
+    "brier": 0.2953701343092373,
+    "baseline_brier": 0.2518536877240117
+  },
+  "APEX_Dex_exploratory": {
+    "n": 70,
+    "nonresponders": 42,
+    "auroc": 0.39540816326530615,
+    "auc_ci95": [
+      0.2618835034013606,
+      0.532312925170068
+    ],
+    "p_auc_gt_half": 0.9306374937963057,
+    "average_precision": 0.5504171424119076,
+    "prevalence": 0.6,
+    "brier": 0.43109619401258764,
+    "baseline_brier": 0.24633486047480213
+  },
+  "primary_screen_pass": false,
+  "signature_sha256": "c73a51282c551f4a0f1c47f370fac78ca3dfee38d95921e9d3612278933b0783",
+  "interpretation": "Trial-held-out retrospective association, not prospective validation, not causal resistance, and no spatial transfer validation."
+}

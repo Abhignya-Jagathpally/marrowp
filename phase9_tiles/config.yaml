@@ -1,0 +1,9 @@
+scale_um: 128
+seed: 7
+folds: 5
+cpu_threads: 4
+batch_size: 16
+signal_threshold: 0.15
+min_signal_fraction: 0.05
+ridge_alphas: [1, 10, 100, 1000]
+endpoints: [MZB1, IRF4, SLAMF7, TNFRSF17]

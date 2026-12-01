@@ -1,0 +1,27 @@
+{
+  "alpha": 0.4,
+  "within_patient_fraction": 0.9,
+  "patients": [
+    "SYNTH_00",
+    "SYNTH_08"
+  ],
+  "half_widths": {
+    "cytotoxic_effector_transcripts/cell": 0.6710171699523926,
+    "cytotoxic_effector_transcripts/neighbors": 0.2628183364868164,
+    "er_stress_transcripts/cell": 0.9618782997131348,
+    "er_stress_transcripts/neighbors": 0.43701648712158203,
+    "mif_transcripts/cell": 5.643293857574463,
+    "mif_transcripts/neighbors": 0.6849932670593262,
+    "proteasome_beta_transcripts/cell": 0.7920236587524414,
+    "proteasome_beta_transcripts/neighbors": 0.3155207633972168,
+    "ror2_transcripts/cell": 4.695332050323486,
+    "ror2_transcripts/neighbors": 0.45957040786743164,
+    "wnt5a_ror2_colocalization/cell": 9.652810096740723,
+    "wnt5a_ror2_transcripts/cell": 0.9587764739990234,
+    "wnt5a_ror2_transcripts/neighbors": 0.3008289337158203,
+    "wnt5a_transcripts/cell": 4.82993221282959,
+    "wnt5a_transcripts/neighbors": 0.3902745246887207,
+    "wnt_antagonist_transcripts/cell": 0.6187987327575684,
+    "wnt_antagonist_transcripts/neighbors": 0.2789344787597656
+  }
+}

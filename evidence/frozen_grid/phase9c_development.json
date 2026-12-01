@@ -1,0 +1,206 @@
+{
+  "config": {
+    "scale_um": 128,
+    "seed": 7,
+    "folds": 5,
+    "cpu_threads": 4,
+    "batch_size": 16,
+    "signal_threshold": 0.15,
+    "min_signal_fraction": 0.05,
+    "ridge_alphas": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "endpoints": [
+      "MZB1",
+      "IRF4",
+      "SLAMF7",
+      "TNFRSF17"
+    ]
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "YIP_MM_Rep1",
+        "YIP_MM_Rep10",
+        "YIP_MM_Rep2",
+        "YIP_MM_Rep3",
+        "YIP_MM_Rep4",
+        "YIP_MM_Rep6",
+        "YIP_MM_Rep7",
+        "YIP_MM_Rep9"
+      ],
+      "test": [
+        "YIP_MM_Rep5",
+        "YIP_MM_Rep8"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "YIP_MM_Rep10",
+        "YIP_MM_Rep3",
+        "YIP_MM_Rep4",
+        "YIP_MM_Rep5",
+        "YIP_MM_Rep6",
+        "YIP_MM_Rep7",
+        "YIP_MM_Rep8",
+        "YIP_MM_Rep9"
+      ],
+      "test": [
+        "YIP_MM_Rep1",
+        "YIP_MM_Rep2"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "YIP_MM_Rep1",
+        "YIP_MM_Rep2",
+        "YIP_MM_Rep3",
+        "YIP_MM_Rep4",
+        "YIP_MM_Rep5",
+        "YIP_MM_Rep6",
+        "YIP_MM_Rep7",
+        "YIP_MM_Rep8"
+      ],
+      "test": [
+        "YIP_MM_Rep10",
+        "YIP_MM_Rep9"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "YIP_MM_Rep1",
+        "YIP_MM_Rep10",
+        "YIP_MM_Rep2",
+        "YIP_MM_Rep4",
+        "YIP_MM_Rep5",
+        "YIP_MM_Rep6",
+        "YIP_MM_Rep8",
+        "YIP_MM_Rep9"
+      ],
+      "test": [
+        "YIP_MM_Rep3",
+        "YIP_MM_Rep7"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "YIP_MM_Rep1",
+        "YIP_MM_Rep10",
+        "YIP_MM_Rep2",
+        "YIP_MM_Rep3",
+        "YIP_MM_Rep5",
+        "YIP_MM_Rep7",
+        "YIP_MM_Rep8",
+        "YIP_MM_Rep9"
+      ],
+      "test": [
+        "YIP_MM_Rep4",
+        "YIP_MM_Rep6"
+      ]
+    }
+  ],
+  "cache_audit_sha256": "bd5bbae512a16054892330e0d3a52ae519d787963ce72cb7ee25d75ce742ee23",
+  "universe_sha256": "f9c1d5bf0dda081e2b90ffa137d6f36d3f761cd1d6f616397b33a179226141b4",
+  "provenance": [
+    {
+      "slide": "GSM9035029",
+      "patient": "YIP_MM_Rep1",
+      "eligible": 1290,
+      "measured": 1286,
+      "unmeasured": 4,
+      "matrix_sha256": "b0aa56b774f01107b13398e6714150b85a60b1c24e79824426dca2f85d592821",
+      "cells_sha256": "b0863d3e09c9b39718299e58127a6775e376db47de0b10fdbc89685cc0028369"
+    },
+    {
+      "slide": "GSM9035030",
+      "patient": "YIP_MM_Rep2",
+      "eligible": 1226,
+      "measured": 1215,
+      "unmeasured": 11,
+      "matrix_sha256": "13aa3af10ca5a6e4688e4cea4220b75ca3a5a35f9b5cc0295486ef92e7d0425f",
+      "cells_sha256": "a30c6ffcbb4240e21c6e05b6de445bab1aa3a08e81fc89459ca354fe45ca9bb9"
+    },
+    {
+      "slide": "GSM9035031",
+      "patient": "YIP_MM_Rep3",
+      "eligible": 811,
+      "measured": 810,
+      "unmeasured": 1,
+      "matrix_sha256": "278782c1eced469f882ed1429b495ddf204f98fbf17d7d56ec1f05b91fcef8f0",
+      "cells_sha256": "918a33448b72e0073fe4169fc35a8eaf937d21c537bb34311b2caf330468d565"
+    },
+    {
+      "slide": "GSM9035032",
+      "patient": "YIP_MM_Rep4",
+      "eligible": 734,
+      "measured": 734,
+      "unmeasured": 0,
+      "matrix_sha256": "ce34897251ddf26ed95c0580285a8a260c108656d2160a28e80f61aa0caabe83",
+      "cells_sha256": "85d154cafca887abe0ccc2d94e6d9db3a59ffe87f0f96e52b8d1058798ad9173"
+    },
+    {
+      "slide": "GSM9035033",
+      "patient": "YIP_MM_Rep5",
+      "eligible": 392,
+      "measured": 391,
+      "unmeasured": 1,
+      "matrix_sha256": "6223f9a93166f0406624befcb64f38d16b496ee4917d47494eb1e6bedab7bc6a",
+      "cells_sha256": "b9b134d6e478fdc34e90f7721738bf46c4d92b0488722d06298c0acfe48eca48"
+    },
+    {
+      "slide": "GSM9035034",
+      "patient": "YIP_MM_Rep6",
+      "eligible": 994,
+      "measured": 989,
+      "unmeasured": 5,
+      "matrix_sha256": "bdf3b2e8f9ee64c776aa2ffdc2569ce721b79f9c555ca5977d79413d536ad218",
+      "cells_sha256": "90d4287424dc2ec78a4cc9306e681c78649fc201e1a3ef6ead9b0dca66df6282"
+    },
+    {
+      "slide": "GSM9035035",
+      "patient": "YIP_MM_Rep7",
+      "eligible": 379,
+      "measured": 375,
+      "unmeasured": 4,
+      "matrix_sha256": "fd2571a47ea88eb2a99cf5e5f4ec37ccc30a9f99eca280350e7b5d2ee91479de",
+      "cells_sha256": "8adf24deefe97e252c646157835099aa7aeaee85e4689587a5f5ca7523292c12"
+    },
+    {
+      "slide": "GSM9035036",
+      "patient": "YIP_MM_Rep8",
+      "eligible": 753,
+      "measured": 752,
+      "unmeasured": 1,
+      "matrix_sha256": "9ef98a81b801f4ac46ec14a98d059d1e65c87c825f5bebd3102c7af565c9321a",
+      "cells_sha256": "d1f0b7816d1f63f237ca377c62010d6f52fd50cc7bd705f68d269b340199b32a"
+    },
+    {
+      "slide": "GSM9035037",
+      "patient": "YIP_MM_Rep9",
+      "eligible": 785,
+      "measured": 784,
+      "unmeasured": 1,
+      "matrix_sha256": "41d98e0b80fb4caebc3abc51becdf3d83817eec4964a22b57a94737a9107ac33",
+      "cells_sha256": "c0db78813801e7ce69221b375fc5f56d878f1809f7f727c75d4de5bdfe9d3618"
+    },
+    {
+      "slide": "GSM9035038",
+      "patient": "YIP_MM_Rep10",
+      "eligible": 344,
+      "measured": 344,
+      "unmeasured": 0,
+      "matrix_sha256": "24e12123b681e83261e6fe5cf4013bf94ae1303f8e9c736cbc14c77923c3a696",
+      "cells_sha256": "2ab625d0a2ac23ce7806e5889b795b66a1d6294c5c4f191d5a25e26eba45bc1e"
+    }
+  ],
+  "predictions_sha256": "6f626e9a7f19a9c2426b97c68b4bbe3a9fe002a6503c4868095af67472983008",
+  "claim": "exploratory grouped development evaluation, no confirmatory p-values; assay_geometry not image-only"
+}

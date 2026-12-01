@@ -1,0 +1,4 @@
+[freeze] regions=7708 measured=7680 missing=28 slides=10 genes=336 endpoints=4
+[evidence] verified 44 original artifacts, 6 frozen hashes
+[verified] {"phase10_output_hashes": 6, "frozen_hashes": 6, "regions": 7708, "measured": 7680, "missing": 28, "max_recomputed_target_difference": 1.7763568394002505e-15, "specimen_summary_records": 40, "split_summary_records": 400, "joined_records": 320, "negative_absolute_combinations": 28, "negative_centered_combinations": 28, "positive_alignment": 271, "max_sensitivity_specimen_difference": 0.017991574645811248, "scope": "Counts, target transforms, summary and joins independently checked; raw 336-gene matrix and exact original random draws not available. Independent five-category binomial sensitivity uses same sampling distribution."}
+[report] final_atlas.csv, 3 figures, split sensitivity, verification.json

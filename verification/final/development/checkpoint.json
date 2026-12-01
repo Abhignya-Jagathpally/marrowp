@@ -1,0 +1,32 @@
+{
+  "sha256": "4ed9fbdb22fbaffba0a7a0666bf2a7eb3ebb7b02987781ac64add8e686806bc3",
+  "variants": [
+    "median",
+    "geometry",
+    "local",
+    "neighbors",
+    "joint",
+    "shifted",
+    "boosted",
+    "composition",
+    "composition_local",
+    "composition_joint"
+  ],
+  "scales": [
+    32,
+    64
+  ],
+  "patients": [
+    "SYNTH_00",
+    "SYNTH_01",
+    "SYNTH_02",
+    "SYNTH_03",
+    "SYNTH_04",
+    "SYNTH_05",
+    "SYNTH_06",
+    "SYNTH_07",
+    "SYNTH_08"
+  ],
+  "manifest_sha256": "00a94b75f5f09b5c4128c2c80f0cbe98d8484d1c1a1c4df10baf8fbfe5107159",
+  "uncertainty": "none; external intervals are descriptive"
+}

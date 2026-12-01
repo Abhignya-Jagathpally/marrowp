@@ -1,0 +1,216 @@
+[
+  {
+    "release": "marrow_niche_final.zip",
+    "sha256": "4374d953f3aae1b23552588713856000d365d08427e64b79406d31de966c5c55",
+    "bytes": 405786,
+    "overlay": []
+  },
+  {
+    "release": "marrow_phase2_cohort.zip",
+    "sha256": "ff1bf6fb9ffa90536eb8b66b024177e0c6390cebbf18b3060f4291e97ba95651",
+    "bytes": 18618,
+    "overlay": [
+      "scripts/human_power_plan.py",
+      "scripts/cohort_molecular.py",
+      "scripts/run_human_cohort.sh",
+      "resources/power_plan.csv",
+      "resources/GSE299193_matrix_cells_catalog.json",
+      "resources/human_candidates.json",
+      "tests/test_run.log",
+      "tests/test_cohort_molecular.py"
+    ]
+  },
+  {
+    "release": "marrow_phase3_human.zip",
+    "sha256": "f43db54c07843c8e8645c248f2f37dbc7a5076a69bd789d6363cc6bb10017312",
+    "bytes": 12990,
+    "overlay": [
+      "scripts/human_phase3.py",
+      "scripts/run_phase3.sh",
+      "configs/human_development.yaml",
+      "resources/human_candidates.json",
+      "tests/test_human_phase3.py"
+    ]
+  },
+  {
+    "release": "marrow_phase3b.zip",
+    "sha256": "f799c9f510f43f14d8c7fc0ddefd73b4801698d2a2de9ef561293f1fd467fe39",
+    "bytes": 40921,
+    "overlay": [
+      "scripts/cohort_molecular.py",
+      "scripts/run_shared_screen.sh",
+      "resources/shared336_universe.json",
+      "resources/shared336_candidates.json",
+      "resources/development5001_universe.json",
+      "resources/development5001_panel.json",
+      "resources/shared336_panel.json",
+      "resources/development5001_candidates.json",
+      "tests/test_frozen_universe.py"
+    ]
+  },
+  {
+    "release": "marrow_phase4_matched.zip",
+    "sha256": "1e041669179eadaf43c846815bf27c088f68adb0e6f8cf83e2ccfb2a864e8da9",
+    "bytes": 12398,
+    "overlay": [
+      "marrow/training/regional.py",
+      "marrow/models/region_predictor.py",
+      "tests/test_matched_views.py",
+      "scripts/run_human_matched.sh",
+      "configs/human_matched.yaml"
+    ]
+  },
+  {
+    "release": "marrow_phase5_nuclear.zip",
+    "sha256": "4dd51605b0658888c890e2b954d926b7f2291537bdf9447769cdfedb0fe3517f",
+    "bytes": 19178,
+    "overlay": [
+      "marrow/data/nuclear.py",
+      "marrow/data/regions.py",
+      "marrow/models/region_predictor.py",
+      "marrow/training/regional.py",
+      "tests/test_matched_views.py",
+      "tests/test_nuclear_patches.py",
+      "configs/human_nuclear.yaml",
+      "scripts/attach_reviewed_cell_types.py",
+      "scripts/run_human_nuclear.sh"
+    ]
+  },
+  {
+    "release": "marrow_annotation_bridge.zip",
+    "sha256": "f4f009a9a4b5d2fd9cbf750dda9df93a669ede7b3345672868ff9b8e1a9958d6",
+    "bytes": 4321,
+    "overlay": [
+      "scripts/export_yip_labels.R",
+      "scripts/audit_yip_coverage.py"
+    ]
+  },
+  {
+    "release": "marrow_partial_composition.zip",
+    "sha256": "e0e94f6eba1e101148fcfc654779fa17c068f340e6d9e855d12789958bc62078",
+    "bytes": 16937,
+    "overlay": [
+      "marrow/data/regions.py",
+      "marrow/models/region_predictor.py",
+      "marrow/training/regional.py",
+      "scripts/attach_reviewed_cell_types.py",
+      "tests/test_partial_composition.py",
+      "tests/test_matched_views.py"
+    ]
+  },
+  {
+    "release": "phase6_drug_preflight.zip",
+    "sha256": "801778be219b5b06d3de470f65da802ebbc32f6b0d97869b8c95c2d1260922ee",
+    "bytes": 4606,
+    "overlay": [
+      "phase6_drug/gse9782_audit.py",
+      "phase6_drug/test_gse9782_audit.py",
+      "phase6_drug/README.md"
+    ]
+  },
+  {
+    "release": "marrow_phase6b_signature.zip",
+    "sha256": "e6acc6c3b382d2c98412a5b6b70a0e9715f6b1464cf010c1e9f797bb6bd6157e",
+    "bytes": 10235,
+    "overlay": [
+      "phase6b/test_clinical_signature.py",
+      "phase6b/shared336_universe.json",
+      "phase6b/clinical_signature.py",
+      "phase6b/README.md"
+    ]
+  },
+  {
+    "release": "marrow_phase6c_functional.zip",
+    "sha256": "c14396449724af827cd56edbefe73cccdc4463603211e68923168e522925a447",
+    "bytes": 6296,
+    "overlay": [
+      "phase6c/test_functional_bridge.py",
+      "phase6c/README.md",
+      "phase6c/functional_bridge.py"
+    ]
+  },
+  {
+    "release": "marrow_phase6_public_geo.zip",
+    "sha256": "f01aa147eee04ae6b063b616d3a46ceb7ca1dbae9421fea87d44b98b6bb5bb77",
+    "bytes": 9411,
+    "overlay": [
+      "phase6_public/test_acquire.py",
+      "phase6_public/acquire.py",
+      "phase6_public/README.md",
+      "phase6_public/paired_program.py",
+      "phase6_public/test_paired_program.py"
+    ]
+  },
+  {
+    "release": "marrow_phase7_public.zip",
+    "sha256": "765e93279a2755c6f02d982820cce2cf65526c35928b735c7ad8d7b28c25fc4c",
+    "bytes": 15973,
+    "overlay": [
+      "phase7_public/GSE148715_samples.csv",
+      "phase7_public/GSE159426_samples.csv",
+      "phase7_public/bridge.py",
+      "phase7_public/test_bridge.py",
+      "phase7_public/locked_program.json"
+    ]
+  },
+  {
+    "release": "marrow_phase8_recoverability.zip",
+    "sha256": "d8657203a7d3254d3c4b695c1fe2a1ea626b9c35f4ae045b2848620c77fe11dd",
+    "bytes": 8983,
+    "overlay": [
+      "phase8_recoverability/verify_transfer.py",
+      "phase8_recoverability/test_screen.py",
+      "phase8_recoverability/locked_program.json",
+      "phase8_recoverability/screen.py"
+    ]
+  },
+  {
+    "release": "marrow_phase9_image_pilot.zip",
+    "sha256": "4fd5371c58a91d7d3331539429bd95340463fd73cd9ffa3612b738e326ff2e87",
+    "bytes": 12148,
+    "overlay": [
+      "phase9_image/configs/pilot.yaml",
+      "phase9_image/main.py",
+      "phase9_image/tests/test_pilot.py",
+      "phase9_image/pilot.py",
+      "phase9_image/README.md",
+      "phase9_image/run.sh",
+      "phase9_image/hash_model.py"
+    ]
+  },
+  {
+    "release": "marrow_phase9b_blinded_review.zip",
+    "sha256": "3ee2fbd1f61a57ab47d79cd1d87de2802cef6cd90877bb318a2a1c677c42be13",
+    "bytes": 2346735,
+    "overlay": []
+  },
+  {
+    "release": "marrow_phase9c_segmentation_free.zip",
+    "sha256": "e43b6c6dd17707b077b509c07d0af0272496ddb614e1a7f394ad3d350418e5c4",
+    "bytes": 13037,
+    "overlay": [
+      "phase9_tiles/test_tiles.py",
+      "phase9_tiles/main.py",
+      "phase9_tiles/config.yaml",
+      "phase9_tiles/shared336.json",
+      "phase9_tiles/README.md",
+      "phase9_tiles/run.sh"
+    ]
+  },
+  {
+    "release": "marrow_phase9d_diagnostics.zip",
+    "sha256": "74214dfd0cefa46bcaa749809cc6d8254832a4703450aaac6f6a813b199164cf",
+    "bytes": 5593,
+    "overlay": [
+      "phase9_diagnostics/test_diagnostics.py",
+      "phase9_diagnostics/main.py",
+      "phase9_diagnostics/README.md"
+    ]
+  },
+  {
+    "release": "marrow_phase9d_final_audit.zip",
+    "sha256": "5c09f9a0f263a25d4b4b503bbc55f886303722ba1ea77920721a818e61a3ccf1",
+    "bytes": 49053,
+    "overlay": []
+  }
+]

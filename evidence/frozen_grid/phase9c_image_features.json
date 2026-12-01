@@ -1,0 +1,259 @@
+{
+  "config": {
+    "scale_um": 128,
+    "seed": 7,
+    "folds": 5,
+    "cpu_threads": 4,
+    "batch_size": 16,
+    "signal_threshold": 0.15,
+    "min_signal_fraction": 0.05,
+    "ridge_alphas": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "endpoints": [
+      "MZB1",
+      "IRF4",
+      "SLAMF7",
+      "TNFRSF17"
+    ]
+  },
+  "encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "torch_version": "2.15.0+cpu",
+  "encoder": "resnet18 ImageNet1K V1",
+  "entries": [
+    {
+      "slide": "GSM9035029",
+      "patient": "YIP_MM_Rep1",
+      "pixel_um": 0.4250083241930429,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        32307,
+        12764
+      ],
+      "image_sha256": "ed3dc754bc2747dfe155f9ff14304a074233c2a02976c8afcd6d981f8a17efd2",
+      "features": "000.npz",
+      "features_sha256": "5b8fb2e9aac47e7d57ac13878790168d676ae5e9af63bbfd7beab3af15eb9be5",
+      "full_tiles": 4494,
+      "excluded_low_signal": 3204,
+      "eligible": 1290,
+      "normalization": [
+        0.0,
+        4441.0
+      ]
+    },
+    {
+      "slide": "GSM9035030",
+      "patient": "YIP_MM_Rep2",
+      "pixel_um": 0.42501230314960625,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        35676,
+        8636
+      ],
+      "image_sha256": "44179391c1d80fd425252caddab839482346e0d8f4a735d7948d7f0f2310013f",
+      "features": "001.npz",
+      "features_sha256": "fae1371f430b54c88048f0ff3dfaeec8e5b764a1c1fc2daf71668f6611de0ccb",
+      "full_tiles": 3304,
+      "excluded_low_signal": 2078,
+      "eligible": 1226,
+      "normalization": [
+        0.0,
+        4776.0
+      ]
+    },
+    {
+      "slide": "GSM9035031",
+      "patient": "YIP_MM_Rep3",
+      "pixel_um": 0.425,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        8573,
+        21310
+      ],
+      "image_sha256": "a752b78569d911d97677e61e664066c51b7d280fd09b2049ca27ad141b934f76",
+      "features": "002.npz",
+      "features_sha256": "5f5bbcd27415b057bff67eafc197dbd40047de4fc2ba60196d067a9e6c339e54",
+      "full_tiles": 1960,
+      "excluded_low_signal": 1149,
+      "eligible": 811,
+      "normalization": [
+        0.0,
+        4671.0
+      ]
+    },
+    {
+      "slide": "GSM9035032",
+      "patient": "YIP_MM_Rep4",
+      "pixel_um": 0.425,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        13651,
+        9973
+      ],
+      "image_sha256": "a510f0366ee14129e243a2597dfb5240246f66ce0cbd4a72ea93f2c27c585f25",
+      "features": "003.npz",
+      "features_sha256": "6e7ff80a56f71eacd2ebf108cba4a64f0336291c7ca57b383e16b55a968bd513",
+      "full_tiles": 1485,
+      "excluded_low_signal": 751,
+      "eligible": 734,
+      "normalization": [
+        0.0,
+        3484.2549999999756
+      ]
+    },
+    {
+      "slide": "GSM9035033",
+      "patient": "YIP_MM_Rep5",
+      "pixel_um": 0.4250186647708792,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        17041,
+        8548
+      ],
+      "image_sha256": "f3aa5ab1c6f0dc34b99b7bfb113891887f34870e0e228dd66ce9049a06da5c24",
+      "features": "004.npz",
+      "features_sha256": "c7256c3a73943c8697a82d0baa1c6b8bd26bb8333f9c500aaac2061d01a9a17c",
+      "full_tiles": 1568,
+      "excluded_low_signal": 1176,
+      "eligible": 392,
+      "normalization": [
+        0.0,
+        2876.0
+      ]
+    },
+    {
+      "slide": "GSM9035034",
+      "patient": "YIP_MM_Rep6",
+      "pixel_um": 0.42500347233569724,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        30599,
+        8623
+      ],
+      "image_sha256": "f7b30e1f8ed7b708418245380cabd444668734a5b22df379646fb2f5e9563094",
+      "features": "005.npz",
+      "features_sha256": "c40a916e4ca97d5dd8936d1e29190a2bf744235f9218317bd4f197516b7a6926",
+      "full_tiles": 2828,
+      "excluded_low_signal": 1834,
+      "eligible": 994,
+      "normalization": [
+        0.0,
+        5225.005000000005
+      ]
+    },
+    {
+      "slide": "GSM9035035",
+      "patient": "YIP_MM_Rep7",
+      "pixel_um": 0.42502376770380285,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        11956,
+        7140
+      ],
+      "image_sha256": "41eb2225b7af1c55be9b1a6a3acdb617c4ad72538458856281882b23d9db460b",
+      "features": "006.npz",
+      "features_sha256": "fbdc66635041a743ac38e62a814d2ccb472404dab7b1fff7f54b0ae6fae1c967",
+      "full_tiles": 897,
+      "excluded_low_signal": 518,
+      "eligible": 379,
+      "normalization": [
+        0.0,
+        4342.575000000012
+      ]
+    },
+    {
+      "slide": "GSM9035036",
+      "patient": "YIP_MM_Rep8",
+      "pixel_um": 0.4250245317858035,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        5216,
+        25530
+      ],
+      "image_sha256": "1c2f2306746a0d74af5cb52d3c8f15670c84c03a192feb921bc40df32b2a78e8",
+      "features": "007.npz",
+      "features_sha256": "40424d61be6ba281d000ec05ccb962368163750239631f987949ff4dee341309",
+      "full_tiles": 1428,
+      "excluded_low_signal": 675,
+      "eligible": 753,
+      "normalization": [
+        0.0,
+        5516.0
+      ]
+    },
+    {
+      "slide": "GSM9035037",
+      "patient": "YIP_MM_Rep9",
+      "pixel_um": 0.425,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        13663,
+        15639
+      ],
+      "image_sha256": "5479d135edaae7d7258c8ffaee4228fb7075ad486b94bbe8e431d600357bc9a4",
+      "features": "008.npz",
+      "features_sha256": "8e4c0a231ac72f0edc5d1bd2026985293296010aa2121032240bcf4b53e0eb84",
+      "full_tiles": 2295,
+      "excluded_low_signal": 1510,
+      "eligible": 785,
+      "normalization": [
+        0.0,
+        4163.989999999991
+      ]
+    },
+    {
+      "slide": "GSM9035038",
+      "patient": "YIP_MM_Rep10",
+      "pixel_um": 0.42500747292164864,
+      "origin_um": [
+        0.0,
+        0.0
+      ],
+      "shape": [
+        6880,
+        14218
+      ],
+      "image_sha256": "eca97c0aef2a72cd9e8b19e4c8eb009393c47ae0ced196ed49427710e593be13",
+      "features": "009.npz",
+      "features_sha256": "325d1c9f6ec676637c8ee06428aec547942f4b825c762fbad9f6ea7094af4605",
+      "full_tiles": 1034,
+      "excluded_low_signal": 690,
+      "eligible": 344,
+      "normalization": [
+        0.0,
+        4203.450000000012
+      ]
+    }
+  ],
+  "claim": "image-only region support and features; no nuclei segmentation or molecular files read"
+}

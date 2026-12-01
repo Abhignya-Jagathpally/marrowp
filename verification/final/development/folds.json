@@ -1,0 +1,50 @@
+[
+  {
+    "fold": 0,
+    "fit": [
+      "SYNTH_01",
+      "SYNTH_03",
+      "SYNTH_04",
+      "SYNTH_05",
+      "SYNTH_06",
+      "SYNTH_08"
+    ],
+    "test": [
+      "SYNTH_00",
+      "SYNTH_02",
+      "SYNTH_07"
+    ]
+  },
+  {
+    "fold": 1,
+    "fit": [
+      "SYNTH_00",
+      "SYNTH_01",
+      "SYNTH_02",
+      "SYNTH_04",
+      "SYNTH_06",
+      "SYNTH_07"
+    ],
+    "test": [
+      "SYNTH_03",
+      "SYNTH_05",
+      "SYNTH_08"
+    ]
+  },
+  {
+    "fold": 2,
+    "fit": [
+      "SYNTH_00",
+      "SYNTH_02",
+      "SYNTH_03",
+      "SYNTH_05",
+      "SYNTH_07",
+      "SYNTH_08"
+    ],
+    "test": [
+      "SYNTH_01",
+      "SYNTH_04",
+      "SYNTH_06"
+    ]
+  }
+]

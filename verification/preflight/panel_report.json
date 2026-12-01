@@ -1,0 +1,109 @@
+{
+  "slides": [
+    {
+      "slide": "SYNTH_00",
+      "patient": "SYNTH_00",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 1993
+    },
+    {
+      "slide": "SYNTH_01",
+      "patient": "SYNTH_01",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 1997
+    },
+    {
+      "slide": "SYNTH_02",
+      "patient": "SYNTH_02",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2029
+    },
+    {
+      "slide": "SYNTH_03",
+      "patient": "SYNTH_03",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2041
+    },
+    {
+      "slide": "SYNTH_04",
+      "patient": "SYNTH_04",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2015
+    },
+    {
+      "slide": "SYNTH_05",
+      "patient": "SYNTH_05",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2042
+    },
+    {
+      "slide": "SYNTH_06",
+      "patient": "SYNTH_06",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2057
+    },
+    {
+      "slide": "SYNTH_07",
+      "patient": "SYNTH_07",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 1991
+    },
+    {
+      "slide": "SYNTH_08",
+      "patient": "SYNTH_08",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2005
+    },
+    {
+      "slide": "EXT_00",
+      "patient": "EXT_00",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 1974
+    },
+    {
+      "slide": "EXT_01",
+      "patient": "EXT_01",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2026
+    },
+    {
+      "slide": "EXT_02",
+      "patient": "EXT_02",
+      "panel_size": 19,
+      "cells": 121,
+      "nnz": 2043
+    }
+  ],
+  "intersection": [
+    "ACTB",
+    "DDIT3",
+    "DKK1",
+    "DNAJB9",
+    "FRZB",
+    "GNLY",
+    "GZMB",
+    "HSP90B1",
+    "HSPA5",
+    "MIF",
+    "NKG7",
+    "PRF1",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "ROR2",
+    "SFRP1",
+    "SFRP2",
+    "WNT5A"
+  ]
+}

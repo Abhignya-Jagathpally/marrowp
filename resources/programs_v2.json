@@ -1,0 +1,41 @@
+{
+  "provenance": "Investigator-defined transcript abundance targets, not validated resistance signatures. See docs/BIOLOGY.md. No drug response labels.",
+  "programs": {
+    "wnt5a_ror2_transcripts": [
+      "WNT5A",
+      "ROR2"
+    ],
+    "mif_transcripts": [
+      "MIF"
+    ],
+    "er_stress_transcripts": [
+      "HSPA5",
+      "HSP90B1",
+      "DNAJB9",
+      "DDIT3"
+    ],
+    "proteasome_beta_transcripts": [
+      "PSMB5",
+      "PSMB6",
+      "PSMB7"
+    ],
+    "wnt_antagonist_transcripts": [
+      "DKK1",
+      "SFRP1",
+      "SFRP2",
+      "FRZB"
+    ],
+    "cytotoxic_effector_transcripts": [
+      "NKG7",
+      "GNLY",
+      "PRF1",
+      "GZMB"
+    ],
+    "wnt5a_transcripts": [
+      "WNT5A"
+    ],
+    "ror2_transcripts": [
+      "ROR2"
+    ]
+  }
+}

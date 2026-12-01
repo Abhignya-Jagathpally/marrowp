@@ -1,0 +1,134 @@
+{
+  "provenance": "Exploratory measurement screen only. Original programs unchanged; added single-gene candidates based on literature and observed first-sample feature names, including explicitly absent partners. Not a validated or confirmatory registry; no resistance direction is implied.",
+  "programs": {
+    "wnt5a_ror2_transcripts": [
+      "WNT5A",
+      "ROR2"
+    ],
+    "mif_transcripts": [
+      "MIF"
+    ],
+    "er_stress_transcripts": [
+      "HSPA5",
+      "HSP90B1",
+      "DNAJB9",
+      "DDIT3"
+    ],
+    "proteasome_beta_transcripts": [
+      "PSMB5",
+      "PSMB6",
+      "PSMB7"
+    ],
+    "wnt_antagonist_transcripts": [
+      "DKK1",
+      "SFRP1",
+      "SFRP2",
+      "FRZB"
+    ],
+    "cytotoxic_effector_transcripts": [
+      "NKG7",
+      "GNLY",
+      "PRF1",
+      "GZMB"
+    ],
+    "wnt5a_transcripts": [
+      "WNT5A"
+    ],
+    "ror2_transcripts": [
+      "ROR2"
+    ],
+    "screen_psmb5": [
+      "PSMB5"
+    ],
+    "screen_ddit3": [
+      "DDIT3"
+    ],
+    "screen_xbp1": [
+      "XBP1"
+    ],
+    "screen_atf4": [
+      "ATF4"
+    ],
+    "screen_atf6": [
+      "ATF6"
+    ],
+    "screen_eif2ak3": [
+      "EIF2AK3"
+    ],
+    "screen_ern1": [
+      "ERN1"
+    ],
+    "screen_canx": [
+      "CANX"
+    ],
+    "screen_psmc2": [
+      "PSMC2"
+    ],
+    "screen_psmd1": [
+      "PSMD1"
+    ],
+    "screen_itga4": [
+      "ITGA4"
+    ],
+    "screen_itgb1": [
+      "ITGB1"
+    ],
+    "screen_vcam1": [
+      "VCAM1"
+    ],
+    "screen_fn1": [
+      "FN1"
+    ],
+    "screen_cxcr4": [
+      "CXCR4"
+    ],
+    "screen_cxcl12": [
+      "CXCL12"
+    ],
+    "screen_icam1": [
+      "ICAM1"
+    ],
+    "screen_cd44": [
+      "CD44"
+    ],
+    "screen_ncam1": [
+      "NCAM1"
+    ],
+    "screen_cdh2": [
+      "CDH2"
+    ],
+    "screen_itga5": [
+      "ITGA5"
+    ],
+    "screen_itgb7": [
+      "ITGB7"
+    ],
+    "screen_abcb1": [
+      "ABCB1"
+    ],
+    "screen_abcc1": [
+      "ABCC1"
+    ],
+    "screen_abcg2": [
+      "ABCG2"
+    ],
+    "screen_tnfrsf17": [
+      "TNFRSF17"
+    ],
+    "screen_slamf7": [
+      "SLAMF7"
+    ],
+    "screen_irf4": [
+      "IRF4"
+    ],
+    "screen_prdm1": [
+      "PRDM1"
+    ],
+    "screen_mzb1": [
+      "MZB1"
+    ],
+    "screen_cd38": [
+      "CD38"
+    ]
+  }
+}

@@ -1,0 +1,849 @@
+[start] mode=study, device=cpu, synthetic=True, torch=2.10.0+cpu, seed=7
+[registry] universe=19, categories=19, programs=8
+[1/3] Input registration, nuclei, graph and frozen counts
+[read] SYNTH_00: cell coordinates and image
+[read] aligned counts (121, 19), nnz=1993
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_00: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.49,80.68
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16702, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0, mean=9.0148, max=113
+[counts] before: (121, 19), nnz=1993
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.5837, max=109
+[counts] depth zero=0/121, median depth=123.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[118, 766, 2898], kept_edges=[118, 766, 1444], empty_bands=[26, 0, 0], target_edges=884
+[read] SYNTH_01: cell coordinates and image
+[read] aligned counts (121, 19), nnz=1997
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_01: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.46,82.05
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16763, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0063819, mean=9.2704, max=113
+[counts] before: (121, 19), nnz=1997
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7803, max=100
+[counts] depth zero=0/121, median depth=126.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[130, 772, 2886], kept_edges=[130, 772, 1446], empty_bands=[28, 0, 0], target_edges=902
+[read] SYNTH_02: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2029
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_02: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.54,81.91
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16942, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0032924, mean=9.4402, max=113
+[counts] before: (121, 19), nnz=2029
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7255, max=108
+[counts] depth zero=0/121, median depth=125.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[122, 752, 2878], kept_edges=[122, 752, 1445], empty_bands=[27, 0, 0], target_edges=874
+[read] SYNTH_03: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2041
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_03: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.56,81.6
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.17238, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0062964, mean=9.7795, max=113
+[counts] before: (121, 19), nnz=2041
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.8682, max=105
+[counts] depth zero=0/121, median depth=128.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[108, 792, 2868], kept_edges=[108, 792, 1446], empty_bands=[35, 0, 0], target_edges=900
+[read] SYNTH_04: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2015
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_04: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.52,83.01
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.15867, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0070962, mean=9.1549, max=113
+[counts] before: (121, 19), nnz=2015
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.6946, max=119
+[counts] depth zero=0/121, median depth=126.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[122, 788, 2852], kept_edges=[122, 788, 1444], empty_bands=[31, 0, 0], target_edges=910
+[read] SYNTH_05: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2042
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_05: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.56,81.3
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.17416, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0066295, mean=9.9565, max=113
+[counts] before: (121, 19), nnz=2042
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.8804, max=109
+[counts] depth zero=0/121, median depth=129.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[130, 776, 2874], kept_edges=[130, 776, 1447], empty_bands=[28, 0, 0], target_edges=906
+[read] SYNTH_06: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2057
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_06: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.54,81.08
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.17695, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0034384, mean=9.8839, max=113
+[counts] before: (121, 19), nnz=2057
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7564, max=105
+[counts] depth zero=0/121, median depth=128.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[132, 772, 2860], kept_edges=[132, 772, 1446], empty_bands=[25, 0, 0], target_edges=904
+[read] SYNTH_07: cell coordinates and image
+[read] aligned counts (121, 19), nnz=1991
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_07: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.5,83.5
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.163, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.013371, mean=9.3483, max=113
+[counts] before: (121, 19), nnz=1991
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7273, max=108
+[counts] depth zero=0/121, median depth=125.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[116, 772, 2876], kept_edges=[116, 772, 1444], empty_bands=[35, 0, 0], target_edges=888
+[read] SYNTH_08: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2005
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] SYNTH_08: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.5,82.55
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16603, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0084874, mean=9.2638, max=113
+[counts] before: (121, 19), nnz=2005
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.6651, max=115
+[counts] depth zero=0/121, median depth=124.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[100, 788, 2884], kept_edges=[100, 788, 1444], empty_bands=[42, 0, 0], target_edges=888
+[cohort] slides=9, patients=9, nuclei=1089; no RNA-based image filtering
+[2/3] Patient-disjoint training, ablations and checkpoint
+[fold] 0: fit patients=6, test patients=3, fit cells=726, heldout cells=363
+[encoder] masked_cnn, fitting patients=6
+[encoder] epoch=1 masked_reconstruction_mse=0.163116, batches=12
+[encoder] epoch=2 masked_reconstruction_mse=0.102923, batches=12
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3403, mean=3.0906, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.343, mean=3.2603, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3428, mean=3.0521, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3425, mean=3.3193, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3406, mean=3.2951, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3423, mean=3.0884, max=113
+[encoder] fit-only scaler: features=24, constant_or_near_constant=0
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3403, mean=3.0054, max=113
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3403, mean=3.0906, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3431, mean=3.1472, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.343, mean=3.2603, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3428, mean=3.0521, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3425, mean=3.3193, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3406, mean=3.2951, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3419, mean=3.1166, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.3423, mean=3.0884, max=113
+[encoder] SYNTH_00 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-6.1637, mean=0.011644, max=2.8812
+[encoder] SYNTH_01 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.8032, mean=0.0081945, max=5.0429
+[encoder] SYNTH_02 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.4618, mean=0.0080175, max=3.0108
+[encoder] SYNTH_03 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.8215, mean=-0.0018953, max=2.9798
+[encoder] SYNTH_04 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.651, mean=-0.034295, max=2.9813
+[encoder] SYNTH_05 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.7505, mean=0.0084099, max=4.2601
+[encoder] SYNTH_06 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.4307, mean=0.020837, max=2.8501
+[encoder] SYNTH_07 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-3.3133, mean=-0.004802, max=4.0625
+[encoder] SYNTH_08 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.3544, mean=-0.001251, max=2.9906
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] geometry: patients=6, measured_cells=726, params=6256
+[fit] geometry: epoch=1/15, nll_per_transcript=0.294886, concentration=81.2064, sampled_cells=960
+[fit] geometry: epoch=2/15, nll_per_transcript=0.290250, concentration=82.4243, sampled_cells=960
+[fit] geometry: epoch=3/15, nll_per_transcript=0.287639, concentration=83.6500, sampled_cells=960
+[fit] geometry: epoch=4/15, nll_per_transcript=0.287236, concentration=84.8806, sampled_cells=960
+[fit] geometry: epoch=5/15, nll_per_transcript=0.287350, concentration=86.1226, sampled_cells=960
+[fit] geometry: epoch=6/15, nll_per_transcript=0.285732, concentration=87.3715, sampled_cells=960
+[fit] geometry: epoch=7/15, nll_per_transcript=0.286765, concentration=88.6191, sampled_cells=960
+[fit] geometry: epoch=8/15, nll_per_transcript=0.286502, concentration=89.8718, sampled_cells=960
+[fit] geometry: epoch=9/15, nll_per_transcript=0.284934, concentration=91.1173, sampled_cells=960
+[fit] geometry: epoch=10/15, nll_per_transcript=0.284238, concentration=92.3859, sampled_cells=960
+[fit] geometry: epoch=11/15, nll_per_transcript=0.285481, concentration=93.6696, sampled_cells=960
+[fit] geometry: epoch=12/15, nll_per_transcript=0.284934, concentration=94.9529, sampled_cells=960
+[fit] geometry: epoch=13/15, nll_per_transcript=0.285465, concentration=96.2259, sampled_cells=960
+[fit] geometry: epoch=14/15, nll_per_transcript=0.285554, concentration=97.5251, sampled_cells=960
+[fit] geometry: epoch=15/15, nll_per_transcript=0.285528, concentration=98.8418, sampled_cells=960
+[predict] geometry SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01541, mean=0.052632, max=0.6273
+[predict] geometry SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01544, mean=0.052632, max=0.6273
+[predict] geometry SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.015458, mean=0.052632, max=0.6273
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] local: patients=6, measured_cells=726, params=6256
+[fit] local: epoch=1/15, nll_per_transcript=0.305419, concentration=81.1569, sampled_cells=960
+[fit] local: epoch=2/15, nll_per_transcript=0.291123, concentration=82.3750, sampled_cells=960
+[fit] local: epoch=3/15, nll_per_transcript=0.288031, concentration=83.6140, sampled_cells=960
+[fit] local: epoch=4/15, nll_per_transcript=0.286732, concentration=84.8723, sampled_cells=960
+[fit] local: epoch=5/15, nll_per_transcript=0.286021, concentration=86.1721, sampled_cells=960
+[fit] local: epoch=6/15, nll_per_transcript=0.283880, concentration=87.4956, sampled_cells=960
+[fit] local: epoch=7/15, nll_per_transcript=0.285074, concentration=88.8251, sampled_cells=960
+[fit] local: epoch=8/15, nll_per_transcript=0.284628, concentration=90.1646, sampled_cells=960
+[fit] local: epoch=9/15, nll_per_transcript=0.282244, concentration=91.5059, sampled_cells=960
+[fit] local: epoch=10/15, nll_per_transcript=0.282076, concentration=92.8686, sampled_cells=960
+[fit] local: epoch=11/15, nll_per_transcript=0.283010, concentration=94.2314, sampled_cells=960
+[fit] local: epoch=12/15, nll_per_transcript=0.282630, concentration=95.5935, sampled_cells=960
+[fit] local: epoch=13/15, nll_per_transcript=0.283089, concentration=96.9497, sampled_cells=960
+[fit] local: epoch=14/15, nll_per_transcript=0.283243, concentration=98.3222, sampled_cells=960
+[fit] local: epoch=15/15, nll_per_transcript=0.282795, concentration=99.7126, sampled_cells=960
+[predict] local SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01056, mean=0.052632, max=0.65744
+[predict] local SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.010272, mean=0.052632, max=0.65642
+[predict] local SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01074, mean=0.052632, max=0.68929
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] neighbors: patients=6, measured_cells=726, params=6256
+[fit] neighbors: epoch=1/15, nll_per_transcript=0.297664, concentration=81.1196, sampled_cells=960
+[fit] neighbors: epoch=2/15, nll_per_transcript=0.286873, concentration=82.3094, sampled_cells=960
+[fit] neighbors: epoch=3/15, nll_per_transcript=0.282838, concentration=83.5543, sampled_cells=960
+[fit] neighbors: epoch=4/15, nll_per_transcript=0.280828, concentration=84.8570, sampled_cells=960
+[fit] neighbors: epoch=5/15, nll_per_transcript=0.279448, concentration=86.1962, sampled_cells=960
+[fit] neighbors: epoch=6/15, nll_per_transcript=0.276646, concentration=87.5832, sampled_cells=960
+[fit] neighbors: epoch=7/15, nll_per_transcript=0.276289, concentration=88.9912, sampled_cells=960
+[fit] neighbors: epoch=8/15, nll_per_transcript=0.275634, concentration=90.4143, sampled_cells=960
+[fit] neighbors: epoch=9/15, nll_per_transcript=0.273865, concentration=91.8560, sampled_cells=960
+[fit] neighbors: epoch=10/15, nll_per_transcript=0.273012, concentration=93.3112, sampled_cells=960
+[fit] neighbors: epoch=11/15, nll_per_transcript=0.272923, concentration=94.7941, sampled_cells=960
+[fit] neighbors: epoch=12/15, nll_per_transcript=0.273119, concentration=96.2882, sampled_cells=960
+[fit] neighbors: epoch=13/15, nll_per_transcript=0.272707, concentration=97.7872, sampled_cells=960
+[fit] neighbors: epoch=14/15, nll_per_transcript=0.274134, concentration=99.2985, sampled_cells=960
+[fit] neighbors: epoch=15/15, nll_per_transcript=0.273069, concentration=100.8202, sampled_cells=960
+[predict] neighbors SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0039453, mean=0.052632, max=0.70442
+[predict] neighbors SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0038086, mean=0.052632, max=0.71302
+[predict] neighbors SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0040105, mean=0.052632, max=0.67892
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] joint_mean: patients=6, measured_cells=726, params=6256
+[fit] joint_mean: epoch=1/15, nll_per_transcript=0.308871, concentration=80.1647, sampled_cells=960
+[fit] joint_mean: epoch=2/15, nll_per_transcript=0.291228, concentration=81.2525, sampled_cells=960
+[fit] joint_mean: epoch=3/15, nll_per_transcript=0.285679, concentration=82.4642, sampled_cells=960
+[fit] joint_mean: epoch=4/15, nll_per_transcript=0.282777, concentration=83.7470, sampled_cells=960
+[fit] joint_mean: epoch=5/15, nll_per_transcript=0.280629, concentration=85.0867, sampled_cells=960
+[fit] joint_mean: epoch=6/15, nll_per_transcript=0.277519, concentration=86.4703, sampled_cells=960
+[fit] joint_mean: epoch=7/15, nll_per_transcript=0.277067, concentration=87.8809, sampled_cells=960
+[fit] joint_mean: epoch=8/15, nll_per_transcript=0.276332, concentration=89.3118, sampled_cells=960
+[fit] joint_mean: epoch=9/15, nll_per_transcript=0.274212, concentration=90.7635, sampled_cells=960
+[fit] joint_mean: epoch=10/15, nll_per_transcript=0.273357, concentration=92.2278, sampled_cells=960
+[fit] joint_mean: epoch=11/15, nll_per_transcript=0.273223, concentration=93.7199, sampled_cells=960
+[fit] joint_mean: epoch=12/15, nll_per_transcript=0.273185, concentration=95.2244, sampled_cells=960
+[fit] joint_mean: epoch=13/15, nll_per_transcript=0.272657, concentration=96.7357, sampled_cells=960
+[fit] joint_mean: epoch=14/15, nll_per_transcript=0.274115, concentration=98.2594, sampled_cells=960
+[fit] joint_mean: epoch=15/15, nll_per_transcript=0.273060, concentration=99.7915, sampled_cells=960
+[predict] joint_mean SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0034619, mean=0.052632, max=0.71023
+[predict] joint_mean SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0040166, mean=0.052632, max=0.71393
+[predict] joint_mean SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0040046, mean=0.052632, max=0.71141
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] universal: patients=6, measured_cells=726, params=6040
+[fit] universal: epoch=1/15, nll_per_transcript=0.303205, concentration=81.1124, sampled_cells=960
+[fit] universal: epoch=2/15, nll_per_transcript=0.290240, concentration=82.3052, sampled_cells=960
+[fit] universal: epoch=3/15, nll_per_transcript=0.287332, concentration=83.5403, sampled_cells=960
+[fit] universal: epoch=4/15, nll_per_transcript=0.285608, concentration=84.8154, sampled_cells=960
+[fit] universal: epoch=5/15, nll_per_transcript=0.284349, concentration=86.1230, sampled_cells=960
+[fit] universal: epoch=6/15, nll_per_transcript=0.282053, concentration=87.4725, sampled_cells=960
+[fit] universal: epoch=7/15, nll_per_transcript=0.282544, concentration=88.8372, sampled_cells=960
+[fit] universal: epoch=8/15, nll_per_transcript=0.281257, concentration=90.2176, sampled_cells=960
+[fit] universal: epoch=9/15, nll_per_transcript=0.278535, concentration=91.6253, sampled_cells=960
+[fit] universal: epoch=10/15, nll_per_transcript=0.277751, concentration=93.0622, sampled_cells=960
+[fit] universal: epoch=11/15, nll_per_transcript=0.277208, concentration=94.5245, sampled_cells=960
+[fit] universal: epoch=12/15, nll_per_transcript=0.276465, concentration=96.0192, sampled_cells=960
+[fit] universal: epoch=13/15, nll_per_transcript=0.275451, concentration=97.5428, sampled_cells=960
+[fit] universal: epoch=14/15, nll_per_transcript=0.276230, concentration=99.0990, sampled_cells=960
+[fit] universal: epoch=15/15, nll_per_transcript=0.274685, concentration=100.6908, sampled_cells=960
+[predict] universal SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.006042, mean=0.052632, max=0.70812
+[predict] universal SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0039584, mean=0.052632, max=0.7154
+[predict] universal SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0051164, mean=0.052632, max=0.70938
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] joint_attention: patients=6, measured_cells=726, params=6256
+[fit] joint_attention: epoch=1/15, nll_per_transcript=0.303874, concentration=81.1311, sampled_cells=960
+[fit] joint_attention: epoch=2/15, nll_per_transcript=0.289614, concentration=82.3337, sampled_cells=960
+[fit] joint_attention: epoch=3/15, nll_per_transcript=0.286429, concentration=83.5745, sampled_cells=960
+[fit] joint_attention: epoch=4/15, nll_per_transcript=0.284980, concentration=84.8508, sampled_cells=960
+[fit] joint_attention: epoch=5/15, nll_per_transcript=0.283959, concentration=86.1655, sampled_cells=960
+[fit] joint_attention: epoch=6/15, nll_per_transcript=0.281457, concentration=87.5136, sampled_cells=960
+[fit] joint_attention: epoch=7/15, nll_per_transcript=0.281998, concentration=88.8719, sampled_cells=960
+[fit] joint_attention: epoch=8/15, nll_per_transcript=0.280817, concentration=90.2491, sampled_cells=960
+[fit] joint_attention: epoch=9/15, nll_per_transcript=0.278137, concentration=91.6514, sampled_cells=960
+[fit] joint_attention: epoch=10/15, nll_per_transcript=0.277357, concentration=93.0797, sampled_cells=960
+[fit] joint_attention: epoch=11/15, nll_per_transcript=0.277051, concentration=94.5326, sampled_cells=960
+[fit] joint_attention: epoch=12/15, nll_per_transcript=0.276413, concentration=96.0168, sampled_cells=960
+[fit] joint_attention: epoch=13/15, nll_per_transcript=0.275602, concentration=97.5263, sampled_cells=960
+[fit] joint_attention: epoch=14/15, nll_per_transcript=0.276317, concentration=99.0648, sampled_cells=960
+[fit] joint_attention: epoch=15/15, nll_per_transcript=0.274918, concentration=100.6403, sampled_cells=960
+[predict] joint_attention SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0040377, mean=0.052632, max=0.70693
+[predict] joint_attention SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0037865, mean=0.052632, max=0.72341
+[predict] joint_attention SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0045299, mean=0.052632, max=0.71103
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] shuffled: patients=6, measured_cells=726, params=6256
+[fit] shuffled: epoch=1/15, nll_per_transcript=0.304618, concentration=81.1416, sampled_cells=960
+[fit] shuffled: epoch=2/15, nll_per_transcript=0.292029, concentration=82.3385, sampled_cells=960
+[fit] shuffled: epoch=3/15, nll_per_transcript=0.289629, concentration=83.5686, sampled_cells=960
+[fit] shuffled: epoch=4/15, nll_per_transcript=0.288272, concentration=84.8318, sampled_cells=960
+[fit] shuffled: epoch=5/15, nll_per_transcript=0.287702, concentration=86.1198, sampled_cells=960
+[fit] shuffled: epoch=6/15, nll_per_transcript=0.285768, concentration=87.4392, sampled_cells=960
+[fit] shuffled: epoch=7/15, nll_per_transcript=0.286649, concentration=88.7550, sampled_cells=960
+[fit] shuffled: epoch=8/15, nll_per_transcript=0.286180, concentration=90.0717, sampled_cells=960
+[fit] shuffled: epoch=9/15, nll_per_transcript=0.284531, concentration=91.3902, sampled_cells=960
+[fit] shuffled: epoch=10/15, nll_per_transcript=0.283804, concentration=92.7335, sampled_cells=960
+[fit] shuffled: epoch=11/15, nll_per_transcript=0.285075, concentration=94.0715, sampled_cells=960
+[fit] shuffled: epoch=12/15, nll_per_transcript=0.284391, concentration=95.4084, sampled_cells=960
+[fit] shuffled: epoch=13/15, nll_per_transcript=0.284763, concentration=96.7433, sampled_cells=960
+[fit] shuffled: epoch=14/15, nll_per_transcript=0.284991, concentration=98.1005, sampled_cells=960
+[fit] shuffled: epoch=15/15, nll_per_transcript=0.285068, concentration=99.4777, sampled_cells=960
+[predict] shuffled SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012589, mean=0.052632, max=0.64685
+[predict] shuffled SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013177, mean=0.052632, max=0.64818
+[predict] shuffled SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012688, mean=0.052632, max=0.66805
+[control] SYNTH_01 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[control] SYNTH_03 approximate wrapped displacement: median match distance=6.80um, unique matches=92/121
+[control] SYNTH_04 approximate wrapped displacement: median match distance=7.01um, unique matches=88/121
+[control] SYNTH_05 approximate wrapped displacement: median match distance=6.85um, unique matches=94/121
+[control] SYNTH_06 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[control] SYNTH_08 approximate wrapped displacement: median match distance=7.23um, unique matches=94/121
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] shifted: patients=6, measured_cells=726, params=6256
+[fit] shifted: epoch=1/15, nll_per_transcript=0.304550, concentration=81.1314, sampled_cells=960
+[fit] shifted: epoch=2/15, nll_per_transcript=0.291749, concentration=82.3329, sampled_cells=960
+[fit] shifted: epoch=3/15, nll_per_transcript=0.288475, concentration=83.5701, sampled_cells=960
+[fit] shifted: epoch=4/15, nll_per_transcript=0.287052, concentration=84.8429, sampled_cells=960
+[fit] shifted: epoch=5/15, nll_per_transcript=0.286553, concentration=86.1439, sampled_cells=960
+[fit] shifted: epoch=6/15, nll_per_transcript=0.284529, concentration=87.4775, sampled_cells=960
+[fit] shifted: epoch=7/15, nll_per_transcript=0.285774, concentration=88.8045, sampled_cells=960
+[fit] shifted: epoch=8/15, nll_per_transcript=0.284978, concentration=90.1329, sampled_cells=960
+[fit] shifted: epoch=9/15, nll_per_transcript=0.283109, concentration=91.4701, sampled_cells=960
+[fit] shifted: epoch=10/15, nll_per_transcript=0.282636, concentration=92.8283, sampled_cells=960
+[fit] shifted: epoch=11/15, nll_per_transcript=0.283406, concentration=94.1878, sampled_cells=960
+[fit] shifted: epoch=12/15, nll_per_transcript=0.283165, concentration=95.5476, sampled_cells=960
+[fit] shifted: epoch=13/15, nll_per_transcript=0.283612, concentration=96.9015, sampled_cells=960
+[fit] shifted: epoch=14/15, nll_per_transcript=0.283903, concentration=98.2730, sampled_cells=960
+[fit] shifted: epoch=15/15, nll_per_transcript=0.283365, concentration=99.6632, sampled_cells=960
+[control] SYNTH_00 approximate wrapped displacement: median match distance=6.80um, unique matches=91/121
+[predict] shifted SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0104, mean=0.052632, max=0.64273
+[control] SYNTH_02 approximate wrapped displacement: median match distance=6.92um, unique matches=97/121
+[predict] shifted SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0098487, mean=0.052632, max=0.63989
+[control] SYNTH_07 approximate wrapped displacement: median match distance=6.92um, unique matches=91/121
+[predict] shifted SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.010224, mean=0.052632, max=0.63993
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015191, mean=0.052632, max=0.62939
+[fit] shuffled_counts: patients=6, measured_cells=726, params=6256
+[fit] shuffled_counts: epoch=1/15, nll_per_transcript=0.304144, concentration=81.1751, sampled_cells=960
+[fit] shuffled_counts: epoch=2/15, nll_per_transcript=0.292609, concentration=82.3838, sampled_cells=960
+[fit] shuffled_counts: epoch=3/15, nll_per_transcript=0.290200, concentration=83.6248, sampled_cells=960
+[fit] shuffled_counts: epoch=4/15, nll_per_transcript=0.288921, concentration=84.9064, sampled_cells=960
+[fit] shuffled_counts: epoch=5/15, nll_per_transcript=0.287422, concentration=86.2250, sampled_cells=960
+[fit] shuffled_counts: epoch=6/15, nll_per_transcript=0.286283, concentration=87.5428, sampled_cells=960
+[fit] shuffled_counts: epoch=7/15, nll_per_transcript=0.287363, concentration=88.8697, sampled_cells=960
+[fit] shuffled_counts: epoch=8/15, nll_per_transcript=0.286557, concentration=90.2082, sampled_cells=960
+[fit] shuffled_counts: epoch=9/15, nll_per_transcript=0.285296, concentration=91.5303, sampled_cells=960
+[fit] shuffled_counts: epoch=10/15, nll_per_transcript=0.285860, concentration=92.8631, sampled_cells=960
+[fit] shuffled_counts: epoch=11/15, nll_per_transcript=0.283798, concentration=94.2221, sampled_cells=960
+[fit] shuffled_counts: epoch=12/15, nll_per_transcript=0.285204, concentration=95.5595, sampled_cells=960
+[fit] shuffled_counts: epoch=13/15, nll_per_transcript=0.285107, concentration=96.9109, sampled_cells=960
+[fit] shuffled_counts: epoch=14/15, nll_per_transcript=0.285639, concentration=98.2747, sampled_cells=960
+[fit] shuffled_counts: epoch=15/15, nll_per_transcript=0.283759, concentration=99.6584, sampled_cells=960
+[predict] shuffled_counts SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01328, mean=0.052632, max=0.63882
+[predict] shuffled_counts SYNTH_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013133, mean=0.052632, max=0.63907
+[predict] shuffled_counts SYNTH_07: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012882, mean=0.052632, max=0.6319
+[baseline] ridge_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[baseline] boosted_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[composition] composition: design=(726, 7), targets=17, diagnostic only
+[composition] composition_local: design=(726, 31), targets=17, diagnostic only
+[composition] composition_joint: design=(726, 55), targets=17, diagnostic only
+[fold] 1: fit patients=6, test patients=3, fit cells=726, heldout cells=363
+[encoder] masked_cnn, fitting patients=6
+[encoder] epoch=1 masked_reconstruction_mse=0.161124, batches=12
+[encoder] epoch=2 masked_reconstruction_mse=0.093416, batches=12
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.7978, mean=3.0053, max=113
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8006, mean=3.0905, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8068, mean=3.1471, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8064, mean=3.052, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8012, mean=3.295, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8041, mean=3.1164, max=113
+[encoder] fit-only scaler: features=24, constant_or_near_constant=0
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.7978, mean=3.0053, max=113
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8006, mean=3.0905, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8068, mean=3.1471, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8065, mean=3.2601, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8064, mean=3.052, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8043, mean=3.3191, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8012, mean=3.295, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8041, mean=3.1164, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-1.8043, mean=3.0883, max=113
+[encoder] SYNTH_00 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.816, mean=0.0069827, max=2.6286
+[encoder] SYNTH_01 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.5275, mean=0.0076296, max=4.7977
+[encoder] SYNTH_02 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.1512, mean=0.011258, max=2.7579
+[encoder] SYNTH_03 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.5448, mean=0.0039828, max=2.7491
+[encoder] SYNTH_04 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.3833, mean=-0.058663, max=2.7515
+[encoder] SYNTH_05 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.4775, mean=0.019007, max=4.0563
+[encoder] SYNTH_06 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.1218, mean=0.040652, max=2.6577
+[encoder] SYNTH_07 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-3.1164, mean=-0.0078595, max=3.8692
+[encoder] SYNTH_08 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.1024, mean=-0.0086696, max=2.7182
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] geometry: patients=6, measured_cells=726, params=6256
+[fit] geometry: epoch=1/15, nll_per_transcript=0.324618, concentration=79.0598, sampled_cells=960
+[fit] geometry: epoch=2/15, nll_per_transcript=0.301885, concentration=79.2644, sampled_cells=960
+[fit] geometry: epoch=3/15, nll_per_transcript=0.295058, concentration=80.1836, sampled_cells=960
+[fit] geometry: epoch=4/15, nll_per_transcript=0.291860, concentration=81.3471, sampled_cells=960
+[fit] geometry: epoch=5/15, nll_per_transcript=0.291375, concentration=82.5916, sampled_cells=960
+[fit] geometry: epoch=6/15, nll_per_transcript=0.289246, concentration=83.8467, sampled_cells=960
+[fit] geometry: epoch=7/15, nll_per_transcript=0.288697, concentration=85.1021, sampled_cells=960
+[fit] geometry: epoch=8/15, nll_per_transcript=0.289331, concentration=86.3391, sampled_cells=960
+[fit] geometry: epoch=9/15, nll_per_transcript=0.288428, concentration=87.5645, sampled_cells=960
+[fit] geometry: epoch=10/15, nll_per_transcript=0.288988, concentration=88.8054, sampled_cells=960
+[fit] geometry: epoch=11/15, nll_per_transcript=0.286796, concentration=90.0717, sampled_cells=960
+[fit] geometry: epoch=12/15, nll_per_transcript=0.289096, concentration=91.3644, sampled_cells=960
+[fit] geometry: epoch=13/15, nll_per_transcript=0.287568, concentration=92.6698, sampled_cells=960
+[fit] geometry: epoch=14/15, nll_per_transcript=0.286953, concentration=93.9676, sampled_cells=960
+[fit] geometry: epoch=15/15, nll_per_transcript=0.286527, concentration=95.2597, sampled_cells=960
+[predict] geometry SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.015341, mean=0.052632, max=0.63162
+[predict] geometry SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.015138, mean=0.052632, max=0.63438
+[predict] geometry SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.015291, mean=0.052632, max=0.63317
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] local: patients=6, measured_cells=726, params=6256
+[fit] local: epoch=1/15, nll_per_transcript=0.320612, concentration=80.0284, sampled_cells=960
+[fit] local: epoch=2/15, nll_per_transcript=0.298077, concentration=81.0664, sampled_cells=960
+[fit] local: epoch=3/15, nll_per_transcript=0.291474, concentration=82.2554, sampled_cells=960
+[fit] local: epoch=4/15, nll_per_transcript=0.290287, concentration=83.5048, sampled_cells=960
+[fit] local: epoch=5/15, nll_per_transcript=0.289954, concentration=84.7913, sampled_cells=960
+[fit] local: epoch=6/15, nll_per_transcript=0.287190, concentration=86.1227, sampled_cells=960
+[fit] local: epoch=7/15, nll_per_transcript=0.286541, concentration=87.4876, sampled_cells=960
+[fit] local: epoch=8/15, nll_per_transcript=0.286890, concentration=88.8367, sampled_cells=960
+[fit] local: epoch=9/15, nll_per_transcript=0.285786, concentration=90.1822, sampled_cells=960
+[fit] local: epoch=10/15, nll_per_transcript=0.286578, concentration=91.5412, sampled_cells=960
+[fit] local: epoch=11/15, nll_per_transcript=0.284310, concentration=92.8994, sampled_cells=960
+[fit] local: epoch=12/15, nll_per_transcript=0.286778, concentration=94.2761, sampled_cells=960
+[fit] local: epoch=13/15, nll_per_transcript=0.285068, concentration=95.6622, sampled_cells=960
+[fit] local: epoch=14/15, nll_per_transcript=0.284499, concentration=97.0440, sampled_cells=960
+[fit] local: epoch=15/15, nll_per_transcript=0.283291, concentration=98.4481, sampled_cells=960
+[predict] local SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0075481, mean=0.052632, max=0.67164
+[predict] local SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0077464, mean=0.052632, max=0.67393
+[predict] local SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.007934, mean=0.052632, max=0.67317
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] neighbors: patients=6, measured_cells=726, params=6256
+[fit] neighbors: epoch=1/15, nll_per_transcript=0.318306, concentration=79.3968, sampled_cells=960
+[fit] neighbors: epoch=2/15, nll_per_transcript=0.294401, concentration=80.0002, sampled_cells=960
+[fit] neighbors: epoch=3/15, nll_per_transcript=0.288753, concentration=80.9208, sampled_cells=960
+[fit] neighbors: epoch=4/15, nll_per_transcript=0.286160, concentration=81.9518, sampled_cells=960
+[fit] neighbors: epoch=5/15, nll_per_transcript=0.284689, concentration=83.1036, sampled_cells=960
+[fit] neighbors: epoch=6/15, nll_per_transcript=0.281492, concentration=84.3485, sampled_cells=960
+[fit] neighbors: epoch=7/15, nll_per_transcript=0.279527, concentration=85.6402, sampled_cells=960
+[fit] neighbors: epoch=8/15, nll_per_transcript=0.278713, concentration=86.9594, sampled_cells=960
+[fit] neighbors: epoch=9/15, nll_per_transcript=0.277970, concentration=88.3103, sampled_cells=960
+[fit] neighbors: epoch=10/15, nll_per_transcript=0.277826, concentration=89.6902, sampled_cells=960
+[fit] neighbors: epoch=11/15, nll_per_transcript=0.275490, concentration=91.0885, sampled_cells=960
+[fit] neighbors: epoch=12/15, nll_per_transcript=0.277479, concentration=92.5126, sampled_cells=960
+[fit] neighbors: epoch=13/15, nll_per_transcript=0.275207, concentration=93.9514, sampled_cells=960
+[fit] neighbors: epoch=14/15, nll_per_transcript=0.275722, concentration=95.3990, sampled_cells=960
+[fit] neighbors: epoch=15/15, nll_per_transcript=0.274038, concentration=96.8637, sampled_cells=960
+[predict] neighbors SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0069406, mean=0.052632, max=0.68737
+[predict] neighbors SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0069715, mean=0.052632, max=0.67909
+[predict] neighbors SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0055159, mean=0.052632, max=0.69204
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] joint_mean: patients=6, measured_cells=726, params=6256
+[fit] joint_mean: epoch=1/15, nll_per_transcript=0.315532, concentration=79.9027, sampled_cells=960
+[fit] joint_mean: epoch=2/15, nll_per_transcript=0.294673, concentration=80.8320, sampled_cells=960
+[fit] joint_mean: epoch=3/15, nll_per_transcript=0.289875, concentration=81.9127, sampled_cells=960
+[fit] joint_mean: epoch=4/15, nll_per_transcript=0.285455, concentration=83.1376, sampled_cells=960
+[fit] joint_mean: epoch=5/15, nll_per_transcript=0.284692, concentration=84.4357, sampled_cells=960
+[fit] joint_mean: epoch=6/15, nll_per_transcript=0.281316, concentration=85.7884, sampled_cells=960
+[fit] joint_mean: epoch=7/15, nll_per_transcript=0.279414, concentration=87.1845, sampled_cells=960
+[fit] joint_mean: epoch=8/15, nll_per_transcript=0.278410, concentration=88.5904, sampled_cells=960
+[fit] joint_mean: epoch=9/15, nll_per_transcript=0.277551, concentration=90.0262, sampled_cells=960
+[fit] joint_mean: epoch=10/15, nll_per_transcript=0.277426, concentration=91.4824, sampled_cells=960
+[fit] joint_mean: epoch=11/15, nll_per_transcript=0.274947, concentration=92.9530, sampled_cells=960
+[fit] joint_mean: epoch=12/15, nll_per_transcript=0.276939, concentration=94.4566, sampled_cells=960
+[fit] joint_mean: epoch=13/15, nll_per_transcript=0.274806, concentration=95.9622, sampled_cells=960
+[fit] joint_mean: epoch=14/15, nll_per_transcript=0.275171, concentration=97.4833, sampled_cells=960
+[fit] joint_mean: epoch=15/15, nll_per_transcript=0.273452, concentration=99.0146, sampled_cells=960
+[predict] joint_mean SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0068839, mean=0.052632, max=0.70138
+[predict] joint_mean SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0068768, mean=0.052632, max=0.68908
+[predict] joint_mean SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.005606, mean=0.052632, max=0.70677
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] universal: patients=6, measured_cells=726, params=6040
+[fit] universal: epoch=1/15, nll_per_transcript=0.316237, concentration=80.5282, sampled_cells=960
+[fit] universal: epoch=2/15, nll_per_transcript=0.294158, concentration=81.6786, sampled_cells=960
+[fit] universal: epoch=3/15, nll_per_transcript=0.289421, concentration=82.9341, sampled_cells=960
+[fit] universal: epoch=4/15, nll_per_transcript=0.288013, concentration=84.2364, sampled_cells=960
+[fit] universal: epoch=5/15, nll_per_transcript=0.286781, concentration=85.5810, sampled_cells=960
+[fit] universal: epoch=6/15, nll_per_transcript=0.283434, concentration=86.9644, sampled_cells=960
+[fit] universal: epoch=7/15, nll_per_transcript=0.281723, concentration=88.3783, sampled_cells=960
+[fit] universal: epoch=8/15, nll_per_transcript=0.281205, concentration=89.8130, sampled_cells=960
+[fit] universal: epoch=9/15, nll_per_transcript=0.280224, concentration=91.2682, sampled_cells=960
+[fit] universal: epoch=10/15, nll_per_transcript=0.280264, concentration=92.7347, sampled_cells=960
+[fit] universal: epoch=11/15, nll_per_transcript=0.277194, concentration=94.2275, sampled_cells=960
+[fit] universal: epoch=12/15, nll_per_transcript=0.279188, concentration=95.7596, sampled_cells=960
+[fit] universal: epoch=13/15, nll_per_transcript=0.276747, concentration=97.2966, sampled_cells=960
+[fit] universal: epoch=14/15, nll_per_transcript=0.276938, concentration=98.8560, sampled_cells=960
+[fit] universal: epoch=15/15, nll_per_transcript=0.274696, concentration=100.4387, sampled_cells=960
+[predict] universal SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0075132, mean=0.052632, max=0.69463
+[predict] universal SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0074715, mean=0.052632, max=0.68017
+[predict] universal SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0079945, mean=0.052632, max=0.70482
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] joint_attention: patients=6, measured_cells=726, params=6256
+[fit] joint_attention: epoch=1/15, nll_per_transcript=0.316056, concentration=80.3083, sampled_cells=960
+[fit] joint_attention: epoch=2/15, nll_per_transcript=0.295161, concentration=81.4166, sampled_cells=960
+[fit] joint_attention: epoch=3/15, nll_per_transcript=0.290792, concentration=82.6486, sampled_cells=960
+[fit] joint_attention: epoch=4/15, nll_per_transcript=0.289092, concentration=83.9417, sampled_cells=960
+[fit] joint_attention: epoch=5/15, nll_per_transcript=0.288314, concentration=85.2828, sampled_cells=960
+[fit] joint_attention: epoch=6/15, nll_per_transcript=0.284844, concentration=86.6708, sampled_cells=960
+[fit] joint_attention: epoch=7/15, nll_per_transcript=0.283466, concentration=88.0805, sampled_cells=960
+[fit] joint_attention: epoch=8/15, nll_per_transcript=0.283135, concentration=89.4968, sampled_cells=960
+[fit] joint_attention: epoch=9/15, nll_per_transcript=0.282049, concentration=90.9256, sampled_cells=960
+[fit] joint_attention: epoch=10/15, nll_per_transcript=0.281874, concentration=92.3726, sampled_cells=960
+[fit] joint_attention: epoch=11/15, nll_per_transcript=0.278824, concentration=93.8412, sampled_cells=960
+[fit] joint_attention: epoch=12/15, nll_per_transcript=0.280615, concentration=95.3561, sampled_cells=960
+[fit] joint_attention: epoch=13/15, nll_per_transcript=0.278185, concentration=96.8858, sampled_cells=960
+[fit] joint_attention: epoch=14/15, nll_per_transcript=0.278446, concentration=98.4368, sampled_cells=960
+[fit] joint_attention: epoch=15/15, nll_per_transcript=0.275952, concentration=100.0168, sampled_cells=960
+[predict] joint_attention SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0082169, mean=0.052632, max=0.69236
+[predict] joint_attention SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0076657, mean=0.052632, max=0.68105
+[predict] joint_attention SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0085677, mean=0.052632, max=0.70444
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] shuffled: patients=6, measured_cells=726, params=6256
+[fit] shuffled: epoch=1/15, nll_per_transcript=0.314079, concentration=80.5611, sampled_cells=960
+[fit] shuffled: epoch=2/15, nll_per_transcript=0.296518, concentration=81.7420, sampled_cells=960
+[fit] shuffled: epoch=3/15, nll_per_transcript=0.293114, concentration=82.9960, sampled_cells=960
+[fit] shuffled: epoch=4/15, nll_per_transcript=0.291600, concentration=84.3007, sampled_cells=960
+[fit] shuffled: epoch=5/15, nll_per_transcript=0.291287, concentration=85.6461, sampled_cells=960
+[fit] shuffled: epoch=6/15, nll_per_transcript=0.288895, concentration=87.0256, sampled_cells=960
+[fit] shuffled: epoch=7/15, nll_per_transcript=0.288171, concentration=88.4065, sampled_cells=960
+[fit] shuffled: epoch=8/15, nll_per_transcript=0.288662, concentration=89.7666, sampled_cells=960
+[fit] shuffled: epoch=9/15, nll_per_transcript=0.287680, concentration=91.1151, sampled_cells=960
+[fit] shuffled: epoch=10/15, nll_per_transcript=0.288081, concentration=92.4672, sampled_cells=960
+[fit] shuffled: epoch=11/15, nll_per_transcript=0.286036, concentration=93.8246, sampled_cells=960
+[fit] shuffled: epoch=12/15, nll_per_transcript=0.288303, concentration=95.2110, sampled_cells=960
+[fit] shuffled: epoch=13/15, nll_per_transcript=0.286631, concentration=96.5910, sampled_cells=960
+[fit] shuffled: epoch=14/15, nll_per_transcript=0.286165, concentration=97.9774, sampled_cells=960
+[fit] shuffled: epoch=15/15, nll_per_transcript=0.285439, concentration=99.3749, sampled_cells=960
+[predict] shuffled SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012828, mean=0.052632, max=0.64941
+[predict] shuffled SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012773, mean=0.052632, max=0.64154
+[predict] shuffled SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012924, mean=0.052632, max=0.64084
+[control] SYNTH_00 approximate wrapped displacement: median match distance=6.80um, unique matches=91/121
+[control] SYNTH_01 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[control] SYNTH_02 approximate wrapped displacement: median match distance=6.92um, unique matches=97/121
+[control] SYNTH_04 approximate wrapped displacement: median match distance=7.01um, unique matches=88/121
+[control] SYNTH_06 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[control] SYNTH_07 approximate wrapped displacement: median match distance=6.92um, unique matches=91/121
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] shifted: patients=6, measured_cells=726, params=6256
+[fit] shifted: epoch=1/15, nll_per_transcript=0.314670, concentration=80.4827, sampled_cells=960
+[fit] shifted: epoch=2/15, nll_per_transcript=0.296371, concentration=81.6441, sampled_cells=960
+[fit] shifted: epoch=3/15, nll_per_transcript=0.292528, concentration=82.8939, sampled_cells=960
+[fit] shifted: epoch=4/15, nll_per_transcript=0.290923, concentration=84.1981, sampled_cells=960
+[fit] shifted: epoch=5/15, nll_per_transcript=0.290370, concentration=85.5489, sampled_cells=960
+[fit] shifted: epoch=6/15, nll_per_transcript=0.287534, concentration=86.9414, sampled_cells=960
+[fit] shifted: epoch=7/15, nll_per_transcript=0.286805, concentration=88.3409, sampled_cells=960
+[fit] shifted: epoch=8/15, nll_per_transcript=0.286983, concentration=89.7278, sampled_cells=960
+[fit] shifted: epoch=9/15, nll_per_transcript=0.286232, concentration=91.1062, sampled_cells=960
+[fit] shifted: epoch=10/15, nll_per_transcript=0.286583, concentration=92.4860, sampled_cells=960
+[fit] shifted: epoch=11/15, nll_per_transcript=0.284568, concentration=93.8717, sampled_cells=960
+[fit] shifted: epoch=12/15, nll_per_transcript=0.286655, concentration=95.2838, sampled_cells=960
+[fit] shifted: epoch=13/15, nll_per_transcript=0.285250, concentration=96.6886, sampled_cells=960
+[fit] shifted: epoch=14/15, nll_per_transcript=0.284769, concentration=98.0993, sampled_cells=960
+[fit] shifted: epoch=15/15, nll_per_transcript=0.283510, concentration=99.5242, sampled_cells=960
+[control] SYNTH_03 approximate wrapped displacement: median match distance=6.80um, unique matches=92/121
+[predict] shifted SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.010304, mean=0.052632, max=0.66317
+[control] SYNTH_05 approximate wrapped displacement: median match distance=6.85um, unique matches=94/121
+[predict] shifted SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0097913, mean=0.052632, max=0.66995
+[control] SYNTH_08 approximate wrapped displacement: median match distance=7.23um, unique matches=94/121
+[predict] shifted SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.011354, mean=0.052632, max=0.65995
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015098, mean=0.052632, max=0.62984
+[fit] shuffled_counts: patients=6, measured_cells=726, params=6256
+[fit] shuffled_counts: epoch=1/15, nll_per_transcript=0.316997, concentration=80.5080, sampled_cells=960
+[fit] shuffled_counts: epoch=2/15, nll_per_transcript=0.296365, concentration=81.6888, sampled_cells=960
+[fit] shuffled_counts: epoch=3/15, nll_per_transcript=0.293509, concentration=82.9376, sampled_cells=960
+[fit] shuffled_counts: epoch=4/15, nll_per_transcript=0.291249, concentration=84.2241, sampled_cells=960
+[fit] shuffled_counts: epoch=5/15, nll_per_transcript=0.290099, concentration=85.5555, sampled_cells=960
+[fit] shuffled_counts: epoch=6/15, nll_per_transcript=0.288287, concentration=86.9198, sampled_cells=960
+[fit] shuffled_counts: epoch=7/15, nll_per_transcript=0.288727, concentration=88.3015, sampled_cells=960
+[fit] shuffled_counts: epoch=8/15, nll_per_transcript=0.288476, concentration=89.6689, sampled_cells=960
+[fit] shuffled_counts: epoch=9/15, nll_per_transcript=0.287119, concentration=91.0290, sampled_cells=960
+[fit] shuffled_counts: epoch=10/15, nll_per_transcript=0.287919, concentration=92.3897, sampled_cells=960
+[fit] shuffled_counts: epoch=11/15, nll_per_transcript=0.287614, concentration=93.7584, sampled_cells=960
+[fit] shuffled_counts: epoch=12/15, nll_per_transcript=0.286043, concentration=95.1393, sampled_cells=960
+[fit] shuffled_counts: epoch=13/15, nll_per_transcript=0.285658, concentration=96.5096, sampled_cells=960
+[fit] shuffled_counts: epoch=14/15, nll_per_transcript=0.286823, concentration=97.8637, sampled_cells=960
+[fit] shuffled_counts: epoch=15/15, nll_per_transcript=0.286636, concentration=99.2148, sampled_cells=960
+[predict] shuffled_counts SYNTH_03: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013714, mean=0.052632, max=0.64178
+[predict] shuffled_counts SYNTH_05: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013048, mean=0.052632, max=0.65352
+[predict] shuffled_counts SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013178, mean=0.052632, max=0.64712
+[baseline] ridge_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[baseline] boosted_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[composition] composition: design=(726, 7), targets=17, diagnostic only
+[composition] composition_local: design=(726, 31), targets=17, diagnostic only
+[composition] composition_joint: design=(726, 55), targets=17, diagnostic only
+[fold] 2: fit patients=6, test patients=3, fit cells=726, heldout cells=363
+[encoder] masked_cnn, fitting patients=6
+[encoder] epoch=1 masked_reconstruction_mse=0.168763, batches=12
+[encoder] epoch=2 masked_reconstruction_mse=0.109705, batches=12
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2159, mean=3.0022, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2154, mean=3.144, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2159, mean=3.2571, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2157, mean=3.3161, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2148, mean=3.1134, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2155, mean=3.0852, max=113
+[encoder] fit-only scaler: features=24, constant_or_near_constant=0
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2159, mean=3.0022, max=113
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2158, mean=3.0874, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2154, mean=3.144, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2159, mean=3.2571, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2142, mean=3.0489, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2157, mean=3.3161, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2158, mean=3.2919, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2148, mean=3.1134, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.2155, mean=3.0852, max=113
+[encoder] SYNTH_00 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.9137, mean=0.012526, max=2.2007
+[encoder] SYNTH_01 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.6134, mean=0.008819, max=4.797
+[encoder] SYNTH_02 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.2429, mean=0.0054618, max=2.4556
+[encoder] SYNTH_03 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.6309, mean=-0.011312, max=2.3032
+[encoder] SYNTH_04 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.4679, mean=-0.051973, max=2.3247
+[encoder] SYNTH_05 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.563, mean=0.0030699, max=4.0488
+[encoder] SYNTH_06 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.2131, mean=0.024444, max=2.3175
+[encoder] SYNTH_07 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-3.1895, mean=-0.0040357, max=3.86
+[encoder] SYNTH_08 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.1845, mean=-0.0057098, max=2.3207
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] geometry: patients=6, measured_cells=726, params=6256
+[fit] geometry: epoch=1/15, nll_per_transcript=0.317105, concentration=81.2037, sampled_cells=960
+[fit] geometry: epoch=2/15, nll_per_transcript=0.300577, concentration=82.4007, sampled_cells=960
+[fit] geometry: epoch=3/15, nll_per_transcript=0.294646, concentration=83.5669, sampled_cells=960
+[fit] geometry: epoch=4/15, nll_per_transcript=0.292009, concentration=84.7261, sampled_cells=960
+[fit] geometry: epoch=5/15, nll_per_transcript=0.290314, concentration=85.9218, sampled_cells=960
+[fit] geometry: epoch=6/15, nll_per_transcript=0.289141, concentration=87.1623, sampled_cells=960
+[fit] geometry: epoch=7/15, nll_per_transcript=0.288748, concentration=88.4464, sampled_cells=960
+[fit] geometry: epoch=8/15, nll_per_transcript=0.287855, concentration=89.7290, sampled_cells=960
+[fit] geometry: epoch=9/15, nll_per_transcript=0.286956, concentration=91.0162, sampled_cells=960
+[fit] geometry: epoch=10/15, nll_per_transcript=0.284981, concentration=92.3367, sampled_cells=960
+[fit] geometry: epoch=11/15, nll_per_transcript=0.286609, concentration=93.6671, sampled_cells=960
+[fit] geometry: epoch=12/15, nll_per_transcript=0.286492, concentration=94.9807, sampled_cells=960
+[fit] geometry: epoch=13/15, nll_per_transcript=0.287140, concentration=96.2888, sampled_cells=960
+[fit] geometry: epoch=14/15, nll_per_transcript=0.287063, concentration=97.6031, sampled_cells=960
+[fit] geometry: epoch=15/15, nll_per_transcript=0.286774, concentration=98.9083, sampled_cells=960
+[predict] geometry SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012681, mean=0.052632, max=0.62238
+[predict] geometry SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013881, mean=0.052632, max=0.62238
+[predict] geometry SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012676, mean=0.052632, max=0.62237
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] local: patients=6, measured_cells=726, params=6256
+[fit] local: epoch=1/15, nll_per_transcript=0.321644, concentration=81.2044, sampled_cells=960
+[fit] local: epoch=2/15, nll_per_transcript=0.299124, concentration=82.4189, sampled_cells=960
+[fit] local: epoch=3/15, nll_per_transcript=0.291968, concentration=83.6683, sampled_cells=960
+[fit] local: epoch=4/15, nll_per_transcript=0.290558, concentration=84.9510, sampled_cells=960
+[fit] local: epoch=5/15, nll_per_transcript=0.288578, concentration=86.2519, sampled_cells=960
+[fit] local: epoch=6/15, nll_per_transcript=0.286857, concentration=87.5918, sampled_cells=960
+[fit] local: epoch=7/15, nll_per_transcript=0.286409, concentration=88.9911, sampled_cells=960
+[fit] local: epoch=8/15, nll_per_transcript=0.285348, concentration=90.4031, sampled_cells=960
+[fit] local: epoch=9/15, nll_per_transcript=0.284366, concentration=91.8166, sampled_cells=960
+[fit] local: epoch=10/15, nll_per_transcript=0.282750, concentration=93.2354, sampled_cells=960
+[fit] local: epoch=11/15, nll_per_transcript=0.283871, concentration=94.6791, sampled_cells=960
+[fit] local: epoch=12/15, nll_per_transcript=0.283802, concentration=96.0999, sampled_cells=960
+[fit] local: epoch=13/15, nll_per_transcript=0.284393, concentration=97.5030, sampled_cells=960
+[fit] local: epoch=14/15, nll_per_transcript=0.284201, concentration=98.9158, sampled_cells=960
+[fit] local: epoch=15/15, nll_per_transcript=0.284059, concentration=100.3154, sampled_cells=960
+[predict] local SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0093215, mean=0.052632, max=0.66111
+[predict] local SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0099041, mean=0.052632, max=0.65237
+[predict] local SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0096073, mean=0.052632, max=0.65432
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] neighbors: patients=6, measured_cells=726, params=6256
+[fit] neighbors: epoch=1/15, nll_per_transcript=0.316858, concentration=81.1873, sampled_cells=960
+[fit] neighbors: epoch=2/15, nll_per_transcript=0.296240, concentration=82.3716, sampled_cells=960
+[fit] neighbors: epoch=3/15, nll_per_transcript=0.289184, concentration=83.6534, sampled_cells=960
+[fit] neighbors: epoch=4/15, nll_per_transcript=0.284227, concentration=84.9853, sampled_cells=960
+[fit] neighbors: epoch=5/15, nll_per_transcript=0.281765, concentration=86.3603, sampled_cells=960
+[fit] neighbors: epoch=6/15, nll_per_transcript=0.279200, concentration=87.8055, sampled_cells=960
+[fit] neighbors: epoch=7/15, nll_per_transcript=0.278834, concentration=89.2902, sampled_cells=960
+[fit] neighbors: epoch=8/15, nll_per_transcript=0.276488, concentration=90.7957, sampled_cells=960
+[fit] neighbors: epoch=9/15, nll_per_transcript=0.274970, concentration=92.3218, sampled_cells=960
+[fit] neighbors: epoch=10/15, nll_per_transcript=0.273466, concentration=93.8628, sampled_cells=960
+[fit] neighbors: epoch=11/15, nll_per_transcript=0.274004, concentration=95.4313, sampled_cells=960
+[fit] neighbors: epoch=12/15, nll_per_transcript=0.272931, concentration=96.9890, sampled_cells=960
+[fit] neighbors: epoch=13/15, nll_per_transcript=0.273863, concentration=98.5662, sampled_cells=960
+[fit] neighbors: epoch=14/15, nll_per_transcript=0.274121, concentration=100.1398, sampled_cells=960
+[fit] neighbors: epoch=15/15, nll_per_transcript=0.273130, concentration=101.7186, sampled_cells=960
+[predict] neighbors SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0035269, mean=0.052632, max=0.70013
+[predict] neighbors SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0037935, mean=0.052632, max=0.69621
+[predict] neighbors SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0074959, mean=0.052632, max=0.6691
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] joint_mean: patients=6, measured_cells=726, params=6256
+[fit] joint_mean: epoch=1/15, nll_per_transcript=0.323434, concentration=81.2022, sampled_cells=960
+[fit] joint_mean: epoch=2/15, nll_per_transcript=0.299011, concentration=82.4466, sampled_cells=960
+[fit] joint_mean: epoch=3/15, nll_per_transcript=0.290546, concentration=83.7500, sampled_cells=960
+[fit] joint_mean: epoch=4/15, nll_per_transcript=0.286326, concentration=85.1139, sampled_cells=960
+[fit] joint_mean: epoch=5/15, nll_per_transcript=0.282977, concentration=86.5425, sampled_cells=960
+[fit] joint_mean: epoch=6/15, nll_per_transcript=0.280419, concentration=88.0191, sampled_cells=960
+[fit] joint_mean: epoch=7/15, nll_per_transcript=0.279726, concentration=89.5431, sampled_cells=960
+[fit] joint_mean: epoch=8/15, nll_per_transcript=0.277502, concentration=91.0790, sampled_cells=960
+[fit] joint_mean: epoch=9/15, nll_per_transcript=0.275754, concentration=92.6311, sampled_cells=960
+[fit] joint_mean: epoch=10/15, nll_per_transcript=0.273995, concentration=94.2050, sampled_cells=960
+[fit] joint_mean: epoch=11/15, nll_per_transcript=0.274290, concentration=95.8012, sampled_cells=960
+[fit] joint_mean: epoch=12/15, nll_per_transcript=0.273143, concentration=97.4003, sampled_cells=960
+[fit] joint_mean: epoch=13/15, nll_per_transcript=0.273874, concentration=99.0092, sampled_cells=960
+[fit] joint_mean: epoch=14/15, nll_per_transcript=0.273884, concentration=100.6294, sampled_cells=960
+[fit] joint_mean: epoch=15/15, nll_per_transcript=0.272910, concentration=102.2505, sampled_cells=960
+[predict] joint_mean SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0034536, mean=0.052632, max=0.70078
+[predict] joint_mean SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0038218, mean=0.052632, max=0.71536
+[predict] joint_mean SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0076077, mean=0.052632, max=0.67769
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] universal: patients=6, measured_cells=726, params=6040
+[fit] universal: epoch=1/15, nll_per_transcript=0.323758, concentration=81.2025, sampled_cells=960
+[fit] universal: epoch=2/15, nll_per_transcript=0.296299, concentration=82.4435, sampled_cells=960
+[fit] universal: epoch=3/15, nll_per_transcript=0.290235, concentration=83.7243, sampled_cells=960
+[fit] universal: epoch=4/15, nll_per_transcript=0.288969, concentration=85.0360, sampled_cells=960
+[fit] universal: epoch=5/15, nll_per_transcript=0.286492, concentration=86.3815, sampled_cells=960
+[fit] universal: epoch=6/15, nll_per_transcript=0.284457, concentration=87.7785, sampled_cells=960
+[fit] universal: epoch=7/15, nll_per_transcript=0.283642, concentration=89.2251, sampled_cells=960
+[fit] universal: epoch=8/15, nll_per_transcript=0.282230, concentration=90.6903, sampled_cells=960
+[fit] universal: epoch=9/15, nll_per_transcript=0.280478, concentration=92.1585, sampled_cells=960
+[fit] universal: epoch=10/15, nll_per_transcript=0.278350, concentration=93.6661, sampled_cells=960
+[fit] universal: epoch=11/15, nll_per_transcript=0.278735, concentration=95.1982, sampled_cells=960
+[fit] universal: epoch=12/15, nll_per_transcript=0.277838, concentration=96.7434, sampled_cells=960
+[fit] universal: epoch=13/15, nll_per_transcript=0.278064, concentration=98.3003, sampled_cells=960
+[fit] universal: epoch=14/15, nll_per_transcript=0.277245, concentration=99.8837, sampled_cells=960
+[fit] universal: epoch=15/15, nll_per_transcript=0.275889, concentration=101.4866, sampled_cells=960
+[predict] universal SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.003916, mean=0.052632, max=0.71079
+[predict] universal SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0060825, mean=0.052632, max=0.70932
+[predict] universal SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0089291, mean=0.052632, max=0.66829
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] joint_attention: patients=6, measured_cells=726, params=6256
+[fit] joint_attention: epoch=1/15, nll_per_transcript=0.319904, concentration=81.2040, sampled_cells=960
+[fit] joint_attention: epoch=2/15, nll_per_transcript=0.295782, concentration=82.4321, sampled_cells=960
+[fit] joint_attention: epoch=3/15, nll_per_transcript=0.290149, concentration=83.7017, sampled_cells=960
+[fit] joint_attention: epoch=4/15, nll_per_transcript=0.288823, concentration=84.9985, sampled_cells=960
+[fit] joint_attention: epoch=5/15, nll_per_transcript=0.285852, concentration=86.3337, sampled_cells=960
+[fit] joint_attention: epoch=6/15, nll_per_transcript=0.283847, concentration=87.7169, sampled_cells=960
+[fit] joint_attention: epoch=7/15, nll_per_transcript=0.283442, concentration=89.1546, sampled_cells=960
+[fit] joint_attention: epoch=8/15, nll_per_transcript=0.282046, concentration=90.6088, sampled_cells=960
+[fit] joint_attention: epoch=9/15, nll_per_transcript=0.280283, concentration=92.0718, sampled_cells=960
+[fit] joint_attention: epoch=10/15, nll_per_transcript=0.278162, concentration=93.5600, sampled_cells=960
+[fit] joint_attention: epoch=11/15, nll_per_transcript=0.278580, concentration=95.0772, sampled_cells=960
+[fit] joint_attention: epoch=12/15, nll_per_transcript=0.277488, concentration=96.6065, sampled_cells=960
+[fit] joint_attention: epoch=13/15, nll_per_transcript=0.277514, concentration=98.1561, sampled_cells=960
+[fit] joint_attention: epoch=14/15, nll_per_transcript=0.276859, concentration=99.7355, sampled_cells=960
+[fit] joint_attention: epoch=15/15, nll_per_transcript=0.275478, concentration=101.3342, sampled_cells=960
+[predict] joint_attention SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0030648, mean=0.052632, max=0.71118
+[predict] joint_attention SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0056638, mean=0.052632, max=0.73847
+[predict] joint_attention SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0085643, mean=0.052632, max=0.67859
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] shuffled: patients=6, measured_cells=726, params=6256
+[fit] shuffled: epoch=1/15, nll_per_transcript=0.320628, concentration=81.2060, sampled_cells=960
+[fit] shuffled: epoch=2/15, nll_per_transcript=0.297429, concentration=82.4298, sampled_cells=960
+[fit] shuffled: epoch=3/15, nll_per_transcript=0.292771, concentration=83.6828, sampled_cells=960
+[fit] shuffled: epoch=4/15, nll_per_transcript=0.291864, concentration=84.9474, sampled_cells=960
+[fit] shuffled: epoch=5/15, nll_per_transcript=0.289769, concentration=86.2443, sampled_cells=960
+[fit] shuffled: epoch=6/15, nll_per_transcript=0.288124, concentration=87.5802, sampled_cells=960
+[fit] shuffled: epoch=7/15, nll_per_transcript=0.288074, concentration=88.9701, sampled_cells=960
+[fit] shuffled: epoch=8/15, nll_per_transcript=0.287323, concentration=90.3631, sampled_cells=960
+[fit] shuffled: epoch=9/15, nll_per_transcript=0.286491, concentration=91.7408, sampled_cells=960
+[fit] shuffled: epoch=10/15, nll_per_transcript=0.284466, concentration=93.1233, sampled_cells=960
+[fit] shuffled: epoch=11/15, nll_per_transcript=0.285945, concentration=94.5282, sampled_cells=960
+[fit] shuffled: epoch=12/15, nll_per_transcript=0.285886, concentration=95.8927, sampled_cells=960
+[fit] shuffled: epoch=13/15, nll_per_transcript=0.286472, concentration=97.2507, sampled_cells=960
+[fit] shuffled: epoch=14/15, nll_per_transcript=0.286294, concentration=98.6157, sampled_cells=960
+[fit] shuffled: epoch=15/15, nll_per_transcript=0.286033, concentration=99.9792, sampled_cells=960
+[predict] shuffled SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.013045, mean=0.052632, max=0.63932
+[predict] shuffled SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012489, mean=0.052632, max=0.63723
+[predict] shuffled SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012943, mean=0.052632, max=0.63824
+[control] SYNTH_00 approximate wrapped displacement: median match distance=6.80um, unique matches=91/121
+[control] SYNTH_02 approximate wrapped displacement: median match distance=6.92um, unique matches=97/121
+[control] SYNTH_03 approximate wrapped displacement: median match distance=6.80um, unique matches=92/121
+[control] SYNTH_05 approximate wrapped displacement: median match distance=6.85um, unique matches=94/121
+[control] SYNTH_07 approximate wrapped displacement: median match distance=6.92um, unique matches=91/121
+[control] SYNTH_08 approximate wrapped displacement: median match distance=7.23um, unique matches=94/121
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] shifted: patients=6, measured_cells=726, params=6256
+[fit] shifted: epoch=1/15, nll_per_transcript=0.318536, concentration=81.2057, sampled_cells=960
+[fit] shifted: epoch=2/15, nll_per_transcript=0.296022, concentration=82.4221, sampled_cells=960
+[fit] shifted: epoch=3/15, nll_per_transcript=0.291307, concentration=83.6707, sampled_cells=960
+[fit] shifted: epoch=4/15, nll_per_transcript=0.290480, concentration=84.9374, sampled_cells=960
+[fit] shifted: epoch=5/15, nll_per_transcript=0.288428, concentration=86.2363, sampled_cells=960
+[fit] shifted: epoch=6/15, nll_per_transcript=0.286947, concentration=87.5748, sampled_cells=960
+[fit] shifted: epoch=7/15, nll_per_transcript=0.286973, concentration=88.9635, sampled_cells=960
+[fit] shifted: epoch=8/15, nll_per_transcript=0.285913, concentration=90.3576, sampled_cells=960
+[fit] shifted: epoch=9/15, nll_per_transcript=0.285116, concentration=91.7393, sampled_cells=960
+[fit] shifted: epoch=10/15, nll_per_transcript=0.283374, concentration=93.1249, sampled_cells=960
+[fit] shifted: epoch=11/15, nll_per_transcript=0.284464, concentration=94.5392, sampled_cells=960
+[fit] shifted: epoch=12/15, nll_per_transcript=0.284345, concentration=95.9184, sampled_cells=960
+[fit] shifted: epoch=13/15, nll_per_transcript=0.285255, concentration=97.2950, sampled_cells=960
+[fit] shifted: epoch=14/15, nll_per_transcript=0.285013, concentration=98.6726, sampled_cells=960
+[fit] shifted: epoch=15/15, nll_per_transcript=0.284697, concentration=100.0477, sampled_cells=960
+[control] SYNTH_01 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[predict] shifted SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.010007, mean=0.052632, max=0.66781
+[control] SYNTH_04 approximate wrapped displacement: median match distance=7.01um, unique matches=88/121
+[predict] shifted SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.010219, mean=0.052632, max=0.671
+[control] SYNTH_06 approximate wrapped displacement: median match distance=7.01um, unique matches=94/121
+[predict] shifted SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0093788, mean=0.052632, max=0.66946
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015177, mean=0.052632, max=0.62843
+[fit] shuffled_counts: patients=6, measured_cells=726, params=6256
+[fit] shuffled_counts: epoch=1/15, nll_per_transcript=0.318282, concentration=81.2074, sampled_cells=960
+[fit] shuffled_counts: epoch=2/15, nll_per_transcript=0.296625, concentration=82.4304, sampled_cells=960
+[fit] shuffled_counts: epoch=3/15, nll_per_transcript=0.292115, concentration=83.6834, sampled_cells=960
+[fit] shuffled_counts: epoch=4/15, nll_per_transcript=0.291205, concentration=84.9279, sampled_cells=960
+[fit] shuffled_counts: epoch=5/15, nll_per_transcript=0.288757, concentration=86.2273, sampled_cells=960
+[fit] shuffled_counts: epoch=6/15, nll_per_transcript=0.288144, concentration=87.5621, sampled_cells=960
+[fit] shuffled_counts: epoch=7/15, nll_per_transcript=0.288252, concentration=88.9119, sampled_cells=960
+[fit] shuffled_counts: epoch=8/15, nll_per_transcript=0.288926, concentration=90.2625, sampled_cells=960
+[fit] shuffled_counts: epoch=9/15, nll_per_transcript=0.287215, concentration=91.5984, sampled_cells=960
+[fit] shuffled_counts: epoch=10/15, nll_per_transcript=0.286941, concentration=92.9548, sampled_cells=960
+[fit] shuffled_counts: epoch=11/15, nll_per_transcript=0.287818, concentration=94.2999, sampled_cells=960
+[fit] shuffled_counts: epoch=12/15, nll_per_transcript=0.287324, concentration=95.6391, sampled_cells=960
+[fit] shuffled_counts: epoch=13/15, nll_per_transcript=0.286285, concentration=96.9562, sampled_cells=960
+[fit] shuffled_counts: epoch=14/15, nll_per_transcript=0.286082, concentration=98.3056, sampled_cells=960
+[fit] shuffled_counts: epoch=15/15, nll_per_transcript=0.286181, concentration=99.6532, sampled_cells=960
+[predict] shuffled_counts SYNTH_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.01142, mean=0.052632, max=0.65107
+[predict] shuffled_counts SYNTH_04: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.012436, mean=0.052632, max=0.64519
+[predict] shuffled_counts SYNTH_06: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0097135, mean=0.052632, max=0.65093
+[baseline] ridge_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[baseline] boosted_endpoint: fit=(726, 99), endpoints=17, test_slides=3
+[composition] composition: design=(726, 7), targets=17, diagnostic only
+[composition] composition_local: design=(726, 31), targets=17, diagnostic only
+[composition] composition_joint: design=(726, 55), targets=17, diagnostic only
+[report] oof: prediction rows=277695, patient metrics=2295
+                      endpoint           variant  patients  mean_mae  median_spearman
+wnt5a_ror2_colocalization/cell  boosted_endpoint         9  1.702867         0.718509
+wnt5a_ror2_colocalization/cell       composition         9  2.259917         0.510198
+wnt5a_ror2_colocalization/cell composition_joint         9  2.039922         0.758109
+wnt5a_ror2_colocalization/cell composition_local         9  2.054210         0.756547
+wnt5a_ror2_colocalization/cell          geometry         9  1.958535         0.407712
+wnt5a_ror2_colocalization/cell   joint_attention         9  1.667334         0.750372
+wnt5a_ror2_colocalization/cell        joint_mean         9  1.647849         0.762556
+wnt5a_ror2_colocalization/cell             local         9  1.668130         0.756174
+wnt5a_ror2_colocalization/cell            median         9  1.950618              NaN
+wnt5a_ror2_colocalization/cell         neighbors         9  1.664386         0.769069
+wnt5a_ror2_colocalization/cell    ridge_endpoint         9  2.064398         0.743935
+wnt5a_ror2_colocalization/cell           shifted         9  1.792382         0.584226
+wnt5a_ror2_colocalization/cell          shuffled         9  1.949162         0.327834
+wnt5a_ror2_colocalization/cell   shuffled_counts         9  1.991345        -0.094357
+wnt5a_ror2_colocalization/cell         universal         9  1.663234         0.754620
+[reliability] SYNTH_00: common nonzero split cells=121/121
+[reliability] SYNTH_01: common nonzero split cells=121/121
+[reliability] SYNTH_02: common nonzero split cells=121/121
+[reliability] SYNTH_03: common nonzero split cells=121/121
+[reliability] SYNTH_04: common nonzero split cells=121/121
+[reliability] SYNTH_05: common nonzero split cells=121/121
+[reliability] SYNTH_06: common nonzero split cells=121/121
+[reliability] SYNTH_07: common nonzero split cells=121/121
+[reliability] SYNTH_08: common nonzero split cells=121/121
+[encoder] masked_cnn, fitting patients=7
+[encoder] epoch=1 masked_reconstruction_mse=0.157197, batches=14
+[encoder] epoch=2 masked_reconstruction_mse=0.088903, batches=14
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4482, mean=3.0908, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4476, mean=3.1474, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4478, mean=3.2605, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4482, mean=3.0524, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4479, mean=3.3195, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.448, mean=3.2953, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.448, mean=3.1168, max=113
+[encoder] fit-only scaler: features=24, constant_or_near_constant=0
+[encoder] SYNTH_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.448, mean=3.0056, max=113
+[encoder] SYNTH_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4482, mean=3.0908, max=113
+[encoder] SYNTH_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4476, mean=3.1474, max=113
+[encoder] SYNTH_03 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4478, mean=3.2605, max=113
+[encoder] SYNTH_04 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4482, mean=3.0524, max=113
+[encoder] SYNTH_05 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4479, mean=3.3195, max=113
+[encoder] SYNTH_06 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.448, mean=3.2953, max=113
+[encoder] SYNTH_07 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.448, mean=3.1168, max=113
+[encoder] SYNTH_08 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4489, mean=3.0886, max=113
+[encoder] SYNTH_00 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-6.1014, mean=0.012252, max=2.739
+[encoder] SYNTH_01 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.7567, mean=0.0082504, max=4.9757
+[encoder] SYNTH_02 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.4077, mean=0.0079633, max=2.8635
+[encoder] SYNTH_03 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.7747, mean=-0.0027917, max=2.8421
+[encoder] SYNTH_04 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.6062, mean=-0.036843, max=2.8432
+[encoder] SYNTH_05 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.7045, mean=0.0075555, max=4.2019
+[encoder] SYNTH_06 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.3769, mean=0.021212, max=2.7448
+[encoder] SYNTH_07 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-3.284, mean=-0.0053467, max=4.0066
+[encoder] SYNTH_08 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.313, mean=-0.001844, max=2.8463
+[fit] fit-patient transcript prior: shape=(19,), dtype=float32, finite=19/19, min=0.015059, mean=0.052632, max=0.62564
+[fit] joint_attention: patients=7, measured_cells=847, params=6256
+[fit] joint_attention: epoch=1/15, nll_per_transcript=0.305787, concentration=81.1469, sampled_cells=1120
+[fit] joint_attention: epoch=2/15, nll_per_transcript=0.290392, concentration=82.3565, sampled_cells=1120
+[fit] joint_attention: epoch=3/15, nll_per_transcript=0.287953, concentration=83.6117, sampled_cells=1120
+[fit] joint_attention: epoch=4/15, nll_per_transcript=0.286395, concentration=84.9042, sampled_cells=1120
+[fit] joint_attention: epoch=5/15, nll_per_transcript=0.284624, concentration=86.2250, sampled_cells=1120
+[fit] joint_attention: epoch=6/15, nll_per_transcript=0.282228, concentration=87.5697, sampled_cells=1120
+[fit] joint_attention: epoch=7/15, nll_per_transcript=0.282094, concentration=88.9478, sampled_cells=1120
+[fit] joint_attention: epoch=8/15, nll_per_transcript=0.281353, concentration=90.3543, sampled_cells=1120
+[fit] joint_attention: epoch=9/15, nll_per_transcript=0.279508, concentration=91.7764, sampled_cells=1120
+[fit] joint_attention: epoch=10/15, nll_per_transcript=0.279230, concentration=93.2230, sampled_cells=1120
+[fit] joint_attention: epoch=11/15, nll_per_transcript=0.279808, concentration=94.6877, sampled_cells=1120
+[fit] joint_attention: epoch=12/15, nll_per_transcript=0.277512, concentration=96.1705, sampled_cells=1120
+[fit] joint_attention: epoch=13/15, nll_per_transcript=0.276526, concentration=97.6860, sampled_cells=1120
+[fit] joint_attention: epoch=14/15, nll_per_transcript=0.276248, concentration=99.2276, sampled_cells=1120
+[fit] joint_attention: epoch=15/15, nll_per_transcript=0.274916, concentration=100.7934, sampled_cells=1120
+[predict] joint_attention SYNTH_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0046521, mean=0.052632, max=0.70664
+[predict] joint_attention SYNTH_08: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0069788, mean=0.052632, max=0.69943
+[checkpoint] prespecified=joint_attention, fit=7, calibration=2, finite_intervals=17/17; null means abstain from finite interval
+[3/3] Outputs verified for duplicate prediction keys; results in runs/synthetic

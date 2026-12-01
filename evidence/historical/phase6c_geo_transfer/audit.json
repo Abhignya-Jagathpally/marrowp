@@ -1,0 +1,14 @@
+{
+  "expression_sha256": "43caec3186b78ed796bfce2e4763c75c1ad1985c7f06c676b2b8c2c510a67ae4",
+  "signature_sha256": "c73a51282c551f4a0f1c47f370fac78ca3dfee38d95921e9d3612278933b0783",
+  "scores_sha256": "58f51933bc74e3f32ff8e6fad59613257a3bba14e0739b695931d8cd95dbbb20",
+  "profiles": 58,
+  "genes": 263,
+  "all_zero_genes": [
+    "CCL26",
+    "IFNA1",
+    "IL2"
+  ],
+  "score_median": -3.243144213601202,
+  "status": "outcome_blind_scores_only"
+}

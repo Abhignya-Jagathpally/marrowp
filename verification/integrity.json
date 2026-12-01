@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "development_patients": 9,
+  "external_patients": 3,
+  "development_nuclei": 1089,
+  "external_nuclei": 363,
+  "endpoints": 17,
+  "variants": 15,
+  "oof_rows": 277695,
+  "duplicate_oof_rows": 0,
+  "measured_vs_image_only_proportion_max_abs_difference": 0.0,
+  "external_proportion_max_sum_error": 1.780000000728421e-07
+}

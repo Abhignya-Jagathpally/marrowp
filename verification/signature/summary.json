@@ -1,0 +1,14 @@
+{
+  "drug": "bortezomib",
+  "discovery_patients": 50,
+  "replication_patients": 25,
+  "discovery_spearman": 0.9332533013205282,
+  "replication_spearman": 0.846923076923077,
+  "replication_mae": 0.47533890791145067,
+  "intercept": -3.119243806893643,
+  "selected": 16,
+  "discovery_sha256": "1a20732fcee950ef9c273934dc42de7b1434498dd06e2237b21fd0cd0cb0d980",
+  "validation_sha256": "e23aa25b713665cabd1a296550d8c6010e327b6e89a0c2c5b4f750e458790b88",
+  "status": "candidate_not_automatically_approved",
+  "transform": "signed_log; input must already be log1p(1e4 * proportion) over identical universe"
+}

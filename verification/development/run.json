@@ -1,0 +1,69 @@
+{
+  "mode": "study",
+  "config": {
+    "seed": 7,
+    "synthetic": true,
+    "manifest": "datasets/synthetic/manifest.json",
+    "registry": "resources/synthetic_registry.json",
+    "output": "runs/synthetic",
+    "cpu_threads": 2,
+    "device": "cpu",
+    "data": {
+      "patch_um": 16,
+      "patch_size": 24,
+      "require_mask": true,
+      "radii": [
+        15,
+        30,
+        60
+      ],
+      "max_neighbors": 12,
+      "target_radius": 30
+    },
+    "encoder": {
+      "kind": "masked_cnn",
+      "width": 16,
+      "epochs": 2,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_cells_per_slide": 512
+    },
+    "model": {
+      "width": 24
+    },
+    "training": {
+      "epochs": 15,
+      "steps_per_epoch": 5,
+      "batch_size": 32,
+      "lr": 0.003,
+      "weight_decay": 0.001
+    },
+    "evaluation": {
+      "folds": 3,
+      "variants": [
+        "geometry",
+        "local",
+        "neighbors",
+        "joint_mean",
+        "universal",
+        "joint_attention",
+        "shuffled",
+        "shifted",
+        "shuffled_counts"
+      ],
+      "composition": true,
+      "primary": "wnt5a_ror2_colocalization/cell",
+      "deployment_variant": "joint_attention",
+      "calibration_patients": 2,
+      "alpha": 0.4,
+      "within_patient_fraction": 0.9,
+      "bootstrap": 500,
+      "endpoint_baselines": [
+        "ridge_endpoint",
+        "boosted_endpoint"
+      ]
+    }
+  },
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu"
+}

@@ -1,0 +1,261 @@
+{
+  "series": "GSE299193",
+  "provenance": {
+    "source": "https://github.com/abhignyaj22-crypto/CSCE-6810/blob/d73b5e11cc33a20a03363d1b3caf03b1e9f72cba/workspace/runs/gse299193_v3/ingest/samples.json",
+    "note": "Matrix and panel filenames transcribed from repository manifest; URL scheme converted from FTP to HTTPS. Not freshly downloaded or verified. No patient mapping inferred. Matrix-only catalog; does not include images or cell coordinates. Coordinate file URLs verified against same pinned original manifest; no imagery."
+  },
+  "samples": [
+    {
+      "accession": "GSM9035023",
+      "title": "control sample 1 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: control"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035023/suppl/GSM9035023_Ctrl-1_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035023/suppl/GSM9035023_Ctrl-1_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035023/suppl/GSM9035023_Ctrl-1_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035024",
+      "title": "control sample 2 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: control"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035024/suppl/GSM9035024_Ctrl-2_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035024/suppl/GSM9035024_Ctrl-2_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035024/suppl/GSM9035024_Ctrl-2_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035025",
+      "title": "control sample 3 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: control"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035025/suppl/GSM9035025_Ctrl-3_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035025/suppl/GSM9035025_Ctrl-3_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035025/suppl/GSM9035025_Ctrl-3_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035026",
+      "title": "control sample 4 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: control"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035026/suppl/GSM9035026_Ctrl-4_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035026/suppl/GSM9035026_Ctrl-4_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035026/suppl/GSM9035026_Ctrl-4_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035027",
+      "title": "MGUS sample 1 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MGUS"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035027/suppl/GSM9035027_MGUS-1_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035027/suppl/GSM9035027_MGUS-1_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035027/suppl/GSM9035027_MGUS-1_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035028",
+      "title": "MGUS sample 2 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MGUS"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035028/suppl/GSM9035028_MGUS-2_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035028/suppl/GSM9035028_MGUS-2_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035028/suppl/GSM9035028_MGUS-2_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035029",
+      "title": "MM sample 1 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035029/suppl/GSM9035029_MM-1_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035029/suppl/GSM9035029_MM-1_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035029/suppl/GSM9035029_MM-1_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035030",
+      "title": "MM sample 2 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035030/suppl/GSM9035030_MM-2_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035030/suppl/GSM9035030_MM-2_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035030/suppl/GSM9035030_MM-2_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035031",
+      "title": "MM sample 3 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035031/suppl/GSM9035031_MM-3_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035031/suppl/GSM9035031_MM-3_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035031/suppl/GSM9035031_MM-3_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035032",
+      "title": "MM sample 4 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035032/suppl/GSM9035032_MM-4_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035032/suppl/GSM9035032_MM-4_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035032/suppl/GSM9035032_MM-4_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035033",
+      "title": "MM sample 5 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035033/suppl/GSM9035033_MM-5_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035033/suppl/GSM9035033_MM-5_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035033/suppl/GSM9035033_MM-5_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035034",
+      "title": "MM sample 6 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035034/suppl/GSM9035034_MM-6_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035034/suppl/GSM9035034_MM-6_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035034/suppl/GSM9035034_MM-6_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035035",
+      "title": "MM sample 7 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035035/suppl/GSM9035035_MM-7_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035035/suppl/GSM9035035_MM-7_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035035/suppl/GSM9035035_MM-7_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035036",
+      "title": "MM sample 8 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035036/suppl/GSM9035036_MM-8_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035036/suppl/GSM9035036_MM-8_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035036/suppl/GSM9035036_MM-8_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035037",
+      "title": "MM sample 9 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035037/suppl/GSM9035037_MM-9_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035037/suppl/GSM9035037_MM-9_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035037/suppl/GSM9035037_MM-9_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035038",
+      "title": "MM sample 10 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: MM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035038/suppl/GSM9035038_MM-10_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035038/suppl/GSM9035038_MM-10_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035038/suppl/GSM9035038_MM-10_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035039",
+      "title": "SMM sample 1 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: SMM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035039/suppl/GSM9035039_SM-1_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035039/suppl/GSM9035039_SM-1_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035039/suppl/GSM9035039_SM-1_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035040",
+      "title": "SMM sample 2 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: SMM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035040/suppl/GSM9035040_SM-2_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035040/suppl/GSM9035040_SM-2_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035040/suppl/GSM9035040_SM-2_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035041",
+      "title": "SMM sample 3 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: SMM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035041/suppl/GSM9035041_SM-3_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035041/suppl/GSM9035041_SM-3_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035041/suppl/GSM9035041_SM-3_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035042",
+      "title": "SMM sample 4 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: SMM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035042/suppl/GSM9035042_SM-4_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035042/suppl/GSM9035042_SM-4_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035042/suppl/GSM9035042_SM-4_cells.csv.gz"
+      ]
+    },
+    {
+      "accession": "GSM9035043",
+      "title": "SMM sample 5 (original repository manifest)",
+      "characteristics": [
+        "original_manifest_stage: SMM"
+      ],
+      "files": [
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035043/suppl/GSM9035043_SM-5_cell_feature_matrix.h5",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035043/suppl/GSM9035043_SM-5_gene_panel.json.gz",
+        "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9035nnn/GSM9035043/suppl/GSM9035043_SM-5_cells.csv.gz"
+      ]
+    }
+  ]
+}

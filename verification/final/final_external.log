@@ -1,0 +1,90 @@
+[start] mode=regional-external, device=cpu, synthetic=True, torch=2.10.0+cpu, seed=7
+[registry] universe=19, categories=19, programs=8
+[read] EXT_00: cell coordinates and image
+[read] aligned counts (121, 19), nnz=1974
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[counts] before: (121, 19), nnz=1974
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.6133, max=98
+[counts] depth zero=0/121, median depth=124.0
+[regions] EXT_00 scale=32um: grid=36 -> retained=25, cells=100/121, median_cells=4.0, local=(25, 15), context=(25, 30), empty_rings=0, pooled_counts=(25, 19)
+[regions] EXT_00 scale=64um: grid=9 -> retained=9, cells=121/121, median_cells=12.0, local=(9, 15), context=(9, 30), empty_rings=0, pooled_counts=(9, 19)
+[read] EXT_01: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2026
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[counts] before: (121, 19), nnz=2026
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7077, max=98
+[counts] depth zero=0/121, median depth=127.0
+[regions] EXT_01 scale=32um: grid=36 -> retained=25, cells=100/121, median_cells=4.0, local=(25, 15), context=(25, 30), empty_rings=0, pooled_counts=(25, 19)
+[regions] EXT_01 scale=64um: grid=9 -> retained=9, cells=121/121, median_cells=12.0, local=(9, 15), context=(9, 30), empty_rings=0, pooled_counts=(9, 19)
+[read] EXT_02: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2043
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[counts] before: (121, 19), nnz=2043
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.8678, max=106
+[counts] depth zero=0/121, median depth=129.0
+[regions] EXT_02 scale=32um: grid=36 -> retained=25, cells=100/121, median_cells=4.0, local=(25, 15), context=(25, 30), empty_rings=0, pooled_counts=(25, 19)
+[regions] EXT_02 scale=64um: grid=9 -> retained=9, cells=121/121, median_cells=12.0, local=(9, 15), context=(9, 30), empty_rings=0, pooled_counts=(9, 19)
+[regions] 3 slides, 3 patients, 102 region-scale rows
+[predict] EXT_00 32um median: (25, 3) -> (25, 8), range=5.2817..6.9728
+[predict] EXT_00 32um geometry: (25, 3) -> (25, 8), range=5.0006..6.9711
+[predict] EXT_00 32um local: (25, 18) -> (25, 8), range=4.5276..7.9301
+[predict] EXT_00 32um neighbors: (25, 33) -> (25, 8), range=4.7079..6.9805
+[predict] EXT_00 32um joint: (25, 48) -> (25, 8), range=4.5628..7.4378
+[predict] EXT_00 32um shifted: (25, 48) -> (25, 8), range=4.7715..7.276
+[predict] EXT_00 32um boosted: (25, 48) -> (25, 8), range=4.6411..7.4105
+[predict] EXT_00 32um composition: (25, 7) -> (25, 8), range=4.7376..6.9937
+[predict] EXT_00 32um composition_local: (25, 22) -> (25, 8), range=4.5017..7.9421
+[predict] EXT_00 32um composition_joint: (25, 52) -> (25, 8), range=4.5691..7.3811
+[predict] EXT_00 64um median: (9, 3) -> (9, 8), range=5.3706..7.0811
+[predict] EXT_00 64um geometry: (9, 3) -> (9, 8), range=4.8837..7.0207
+[predict] EXT_00 64um local: (9, 18) -> (9, 8), range=4.7408..7.3819
+[predict] EXT_00 64um neighbors: (9, 33) -> (9, 8), range=4.9413..6.99
+[predict] EXT_00 64um joint: (9, 48) -> (9, 8), range=4.8644..7.2547
+[predict] EXT_00 64um shifted: (9, 48) -> (9, 8), range=4.9425..7.1667
+[predict] EXT_00 64um boosted: (9, 48) -> (9, 8), range=4.9334..7.0798
+[predict] EXT_00 64um composition: (9, 7) -> (9, 8), range=4.8848..7.019
+[predict] EXT_00 64um composition_local: (9, 22) -> (9, 8), range=4.7476..7.3201
+[predict] EXT_00 64um composition_joint: (9, 52) -> (9, 8), range=4.8594..7.1794
+[predict] EXT_01 32um median: (25, 3) -> (25, 8), range=5.2817..6.9728
+[predict] EXT_01 32um geometry: (25, 3) -> (25, 8), range=5.0006..6.9711
+[predict] EXT_01 32um local: (25, 18) -> (25, 8), range=4.5019..7.438
+[predict] EXT_01 32um neighbors: (25, 33) -> (25, 8), range=4.6651..7.0467
+[predict] EXT_01 32um joint: (25, 48) -> (25, 8), range=4.4477..7.358
+[predict] EXT_01 32um shifted: (25, 48) -> (25, 8), range=4.5722..7.0413
+[predict] EXT_01 32um boosted: (25, 48) -> (25, 8), range=4.6692..7.2986
+[predict] EXT_01 32um composition: (25, 7) -> (25, 8), range=4.8331..6.9825
+[predict] EXT_01 32um composition_local: (25, 22) -> (25, 8), range=4.5091..7.4093
+[predict] EXT_01 32um composition_joint: (25, 52) -> (25, 8), range=4.4472..7.3298
+[predict] EXT_01 64um median: (9, 3) -> (9, 8), range=5.3706..7.0811
+[predict] EXT_01 64um geometry: (9, 3) -> (9, 8), range=4.8837..7.0207
+[predict] EXT_01 64um local: (9, 18) -> (9, 8), range=4.602..7.3237
+[predict] EXT_01 64um neighbors: (9, 33) -> (9, 8), range=4.9709..7.1312
+[predict] EXT_01 64um joint: (9, 48) -> (9, 8), range=4.6997..7.2454
+[predict] EXT_01 64um shifted: (9, 48) -> (9, 8), range=5.1152..7.1007
+[predict] EXT_01 64um boosted: (9, 48) -> (9, 8), range=4.8447..7.0921
+[predict] EXT_01 64um composition: (9, 7) -> (9, 8), range=4.9956..7.011
+[predict] EXT_01 64um composition_local: (9, 22) -> (9, 8), range=4.6537..7.3632
+[predict] EXT_01 64um composition_joint: (9, 52) -> (9, 8), range=4.73..7.2642
+[predict] EXT_02 32um median: (25, 3) -> (25, 8), range=5.2817..6.9728
+[predict] EXT_02 32um geometry: (25, 3) -> (25, 8), range=5.0006..6.9711
+[predict] EXT_02 32um local: (25, 18) -> (25, 8), range=4.5106..7.8431
+[predict] EXT_02 32um neighbors: (25, 33) -> (25, 8), range=4.7092..7.1459
+[predict] EXT_02 32um joint: (25, 48) -> (25, 8), range=4.5217..7.5222
+[predict] EXT_02 32um shifted: (25, 48) -> (25, 8), range=4.6782..7.165
+[predict] EXT_02 32um boosted: (25, 48) -> (25, 8), range=4.7158..7.549
+[predict] EXT_02 32um composition: (25, 7) -> (25, 8), range=4.6349..7.0481
+[predict] EXT_02 32um composition_local: (25, 22) -> (25, 8), range=4.3797..7.9376
+[predict] EXT_02 32um composition_joint: (25, 52) -> (25, 8), range=4.5026..7.5479
+[predict] EXT_02 64um median: (9, 3) -> (9, 8), range=5.3706..7.0811
+[predict] EXT_02 64um geometry: (9, 3) -> (9, 8), range=4.8837..7.0207
+[predict] EXT_02 64um local: (9, 18) -> (9, 8), range=4.844..7.5036
+[predict] EXT_02 64um neighbors: (9, 33) -> (9, 8), range=5.0172..7.1325
+[predict] EXT_02 64um joint: (9, 48) -> (9, 8), range=4.9009..7.4369
+[predict] EXT_02 64um shifted: (9, 48) -> (9, 8), range=5.0199..7.2531
+[predict] EXT_02 64um boosted: (9, 48) -> (9, 8), range=4.9247..7.3524
+[predict] EXT_02 64um composition: (9, 7) -> (9, 8), range=4.7687..7.0351
+[predict] EXT_02 64um composition_local: (9, 22) -> (9, 8), range=4.815..7.5028
+[predict] EXT_02 64um composition_joint: (9, 52) -> (9, 8), range=4.8716..7.4582
+[report] external: rows=8160, common_support=816, patients=3, contrasts=144
+[atlas] 16 endpoint-scale decisions; exploratory only, no automatic clinical release
+[locked] checkpoint sha256=4ed9fbdb22fbaffba0a7a0666bf2a7eb3ebb7b02987781ac64add8e686806bc3, measured=True, no fitting

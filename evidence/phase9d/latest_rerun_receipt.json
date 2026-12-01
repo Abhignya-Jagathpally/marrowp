@@ -1,0 +1,12 @@
+{
+  "latest_upload_sha256": "441aea58fbfb1cdda74b1d593e3ee562d3a366580790a9d28b6d5c144f8f6542",
+  "outer_crc_pass": true,
+  "latest_nested_files_identical": 20,
+  "reference_tables_byte_identical": true,
+  "prior_phase9d_checksums": 44,
+  "prior_phase9d_nested_files_identical": 46,
+  "prior_metric_records": 320,
+  "prior_displacement_records": 2560,
+  "local_rerun_numeric_max_difference_against_latest_tables": 0.0,
+  "source_scope": "Latest embedded Phase 9C ZIP is a reduced archive, not byte-identical to the original; development audit matches original exactly. Original image audit independently matched its recorded SHA-256. Raw matrices and images are not included."
+}

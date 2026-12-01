@@ -1,0 +1,50 @@
+[start] mode=external, device=cpu, synthetic=True, torch=2.10.0+cpu, seed=7
+[registry] universe=19, categories=19, programs=8
+[checkpoint] sha256=f743314e867da1ba29b0c15015a1a0925e1d0fb063c2ec3b7d5420bbb90103b0, locked variant=joint_attention
+[read] EXT_00: cell coordinates and image
+[read] aligned counts (121, 19), nnz=1974
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] EXT_00: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.56,82.54
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16288, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0022903, mean=9.09, max=113
+[counts] before: (121, 19), nnz=1974
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.6133, max=98
+[counts] depth zero=0/121, median depth=124.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[118, 786, 2870], kept_edges=[118, 786, 1445], empty_bands=[35, 0, 0], target_edges=904
+[read] EXT_01: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2026
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] EXT_01: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.48,83.03
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.16991, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0065689, mean=9.4409, max=113
+[counts] before: (121, 19), nnz=2026
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.7077, max=98
+[counts] depth zero=0/121, median depth=127.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[110, 794, 2868], kept_edges=[110, 794, 1447], empty_bands=[33, 0, 0], target_edges=904
+[read] EXT_02: cell coordinates and image
+[read] aligned counts (121, 19), nnz=2043
+[read] 121 cells, image=(205, 205), pixel_um=1.0
+[patches] EXT_02: image=(205, 205), centers=121, radius_px=8, intensity_quantiles=15.52,82.59
+[patches] after: accepted=121/121, rejected=0, mask=True
+[patches] tensor: shape=(121, 1, 24, 24), dtype=float32, finite=69696/69696, min=0, mean=0.1794, max=1
+[patches] handcrafted: shape=(121, 8), dtype=float32, finite=968/968, min=0.0073714, mean=10.133, max=113
+[counts] before: (121, 19), nnz=2043
+[counts] after categories: shape=(121, 19), dtype=float32, finite=2299/2299, min=0, mean=6.8678, max=106
+[counts] depth zero=0/121, median depth=129.0
+[graph] 121 nodes -> bands=[15, 30, 60], true_edges=[126, 772, 2876], kept_edges=[126, 772, 1447], empty_bands=[32, 0, 0], target_edges=898
+[cohort] slides=3, patients=3, nuclei=363; no RNA-based image filtering
+[encoder] EXT_00 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4482, mean=3.0307, max=113
+[encoder] EXT_01 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4488, mean=3.1477, max=113
+[encoder] EXT_02 output: shape=(121, 24), dtype=float32, finite=2904/2904, min=-2.4477, mean=3.3784, max=113
+[encoder] EXT_00 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-5.6188, mean=-0.0031768, max=4.7629
+[encoder] EXT_01 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.7173, mean=-0.0055528, max=2.841
+[encoder] EXT_02 standardized: shape=(121, 24), dtype=float32, finite=2904/2904, min=-4.5482, mean=0.010711, max=2.8473
+[predict] joint_attention EXT_00: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0075232, mean=0.052632, max=0.72978
+[predict] joint_attention EXT_01: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0066442, mean=0.052632, max=0.69053
+[predict] joint_attention EXT_02: shape=(121, 19), dtype=float32, finite=2299/2299, min=0.0063372, mean=0.052632, max=0.69006
+[report] external: prediction rows=6171, patient metrics=51
+                      endpoint         variant  patients  mean_mae  median_spearman
+wnt5a_ror2_colocalization/cell joint_attention         3  1.660509         0.752606
+[complete] external: 363 image-eligible nuclei -> runs/external

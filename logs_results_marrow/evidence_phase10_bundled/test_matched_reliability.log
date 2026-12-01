@@ -1,0 +1,12 @@
+test_duplicate_grid (test_matched_reliability.Tests.test_duplicate_grid) ... ok
+test_frozen_real_support (test_matched_reliability.Tests.test_frozen_real_support) ... [freeze] regions=7708 measured=7680 missing=28 slides=10 genes=336 endpoints=4
+ok
+test_locked_config (test_matched_reliability.Tests.test_locked_config) ... ok
+test_pool_nonzero_origin_boundary_and_missing (test_matched_reliability.Tests.test_pool_nonzero_origin_boundary_and_missing) ... ok
+test_split_reproducible (test_matched_reliability.Tests.test_split_reproducible) ... ok
+test_undefined_correlation_is_not_zero (test_matched_reliability.Tests.test_undefined_correlation_is_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.132s
+
+OK

@@ -1,0 +1,31 @@
+[
+  {
+    "run": "/tmp/comp/logs_results_marrow_composition/runs/human_partial_composition5001",
+    "prediction_sha256": "eec60f5c9634b9be22616d0115a0416e8c1ef65316d2943fe933b856f57f734d",
+    "bytes": 44687777,
+    "rows": 2114940,
+    "common_support": 140916,
+    "patient_metric_rows": 1200,
+    "rank_metric_rows": 1200,
+    "patients": 10,
+    "variants": [
+      "boosted_composition",
+      "boosted_composition_availability",
+      "boosted_composition_availability_local",
+      "boosted_composition_availability_local_nuclear",
+      "boosted_composition_local",
+      "boosted_composition_local_nuclear",
+      "boosted_geometry",
+      "boosted_local",
+      "boosted_local_nuclear",
+      "boosted_nuclear",
+      "geometry",
+      "joint",
+      "local",
+      "median",
+      "neighbors"
+    ],
+    "max_mae_difference": 6.661338147750939e-16,
+    "status": "locally_recomputed_and_verified; not independent external validation"
+  }
+]

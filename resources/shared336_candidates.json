@@ -1,0 +1,32 @@
+{
+  "provenance": "Exploratory abundance probes, not drug-response signatures. Additional shared genes selected for biological roles and feature availability, no external expression used.",
+  "programs": {
+    "screen_mzb1": [
+      "MZB1"
+    ],
+    "screen_irf4": [
+      "IRF4"
+    ],
+    "screen_cxcr4": [
+      "CXCR4"
+    ],
+    "screen_cd44": [
+      "CD44"
+    ],
+    "screen_icam1": [
+      "ICAM1"
+    ],
+    "screen_ncam1": [
+      "NCAM1"
+    ],
+    "screen_prdm1": [
+      "PRDM1"
+    ],
+    "screen_slamf7": [
+      "SLAMF7"
+    ],
+    "screen_tnfrsf17": [
+      "TNFRSF17"
+    ]
+  }
+}

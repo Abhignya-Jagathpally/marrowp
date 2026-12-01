@@ -1,0 +1,15 @@
+{
+  "checksums_passed": 44,
+  "nested_files_identical": 46,
+  "wide_rows": 30832,
+  "measured_rows": 30720,
+  "metric_records": 320,
+  "displacement_records": 2560,
+  "previous_metric_max_errors": {
+    "n": 0.0,
+    "mae": 8.881784197001252e-16,
+    "spearman": 9.71445146547012e-17
+  },
+  "source_sha256_matches_previous_manifest": true,
+  "scope": "compact export only; no raw images or raw expression reproduced; identities provisional"
+}
