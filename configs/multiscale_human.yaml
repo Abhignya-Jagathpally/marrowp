@@ -1,0 +1,51 @@
+seed: 7
+threads: 4
+support: original_qc
+center_cap: 2048
+encoder: resnet18
+fov_um: [27, 60, 128]
+resize: 112
+image_batch: 32
+folds: 5
+hidden: 64
+epochs: 20
+steps_per_epoch: 20
+per_group: 16
+lr: 0.001
+align_weight: 0.1
+ridge_alpha: 100.0
+draws: 32
+eval_batch: 256
+export_chunk: 128
+variants:
+  - constant
+  - geometry:ridge
+  - control:ridge
+  - texture:ridge
+  - image:ridge
+  - combined:ridge
+  - control:point
+  - image:point
+  - combined:point
+  - image:point:clip
+  - combined:point:clip
+  - image:count
+  - combined:count
+  - image:gaussian
+  - image:flowmatch
+  - image:meanflow
+  - image:meanflow:clip
+  - combined:meanflow
+  - combined:meanflow:clip
+  - control:shell_meanflow
+  - image:shell_count
+  - image:shell_flowmatch
+  - image:shell_meanflow
+  - image:shell_meanflow:clip
+  - combined:shell_meanflow
+  - combined:shell_meanflow:clip
+  - marginal
+  - center:point
+  - local:point
+  - center:shell_meanflow
+  - local:shell_meanflow

@@ -10,6 +10,9 @@ def main():
     if len(sys.argv)>1 and sys.argv[1]=='program-screen':
         from marrow.biology.screen.main import main as screen
         sys.argv.pop(1); screen(); return
+    if len(sys.argv)>1 and sys.argv[1]=='human-research':
+        from marrow.multiscale.entry import main as human
+        human(sys.argv[2:]); return
     p=argparse.ArgumentParser(description='MarrowP: multiscale research and frozen evidence')
     sub=p.add_subparsers(dest='cmd',required=True)
     q=sub.add_parser('research-smoke',help='Run multiscale CLIP and MeanFlow synthetic integration')
