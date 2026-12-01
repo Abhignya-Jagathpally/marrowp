@@ -1,0 +1,36 @@
+seed: 7
+threads: 4
+radius_um: 128
+neighbors: 12
+pca_components: 16
+folds: 5
+inner_folds: 4
+ridge_alpha: 100.0
+residual_alpha: 1000.0
+shrinkage: 0.25
+rho: 0.35
+hidden: 64
+epochs: 20
+lr: 0.001
+draws: 32
+draw_batch: 4
+pair_cap: 1024
+models:
+  - constant
+  - geometry:local
+  - geometry:wavelet
+  - geometry:wavelet+image
+  - control:local
+  - control:wavelet
+  - residual:local
+  - residual:wavelet
+  - residual:wavelet_full
+  - residual:lowpass
+  - residual:permuted
+  - control:field
+  - combined:iid
+  - combined:field
+  - combined:flowmatch
+  - combined:gaussian
+  - control:count
+  - combined:count
