@@ -12,3 +12,10 @@ runs/
 *.part
 *.bin
 *.ome.tiff
+
+/logs_results_marrow/
+/phase10.log
+/.worktrees/
+/.env
+/.env.*
+!/.env.example
